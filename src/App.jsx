@@ -5,6 +5,7 @@ import ContactPage from './ContactPage.jsx';
 import LumisCaseStudy from './LumisCaseStudy.jsx';
 import FrenchCakeCaseStudy from './FrenchCakeCaseStudy.jsx';
 import LumisBrandCaseStudy from './LumisBrandCaseStudy.jsx';
+import FormeCaseStudy from './FormeCaseStudy.jsx';
 import BeaconCaseStudy from './BeaconCaseStudy.jsx';
 import { isResumePage, isProjectsPage, isContactPage, resumePdfHref } from './navigation.js';
 
@@ -13,6 +14,7 @@ export default function App() {
   const frenchCake = window.location.pathname.replace(/\/+$/, '') === `${import.meta.env.BASE_URL}projects/french-cake`;
   const lumisBrand = window.location.pathname.replace(/\/+$/, '') === `${import.meta.env.BASE_URL}projects/lumis-brand`;
   const beacon = window.location.pathname.replace(/\/+$/, '') === `${import.meta.env.BASE_URL}projects/beacon-trust`;
+  const forme = window.location.pathname.replace(/\/+$/, '') === `${import.meta.env.BASE_URL}projects/forme`;
   const resume = isResumePage();
   const projects = isProjectsPage();
   const contact = isContactPage();
@@ -21,7 +23,7 @@ export default function App() {
       window.location.replace(resumePdfHref);
       return;
     }
-    document.title = frenchCake ? 'The French Cake Company — Grateful Erhis'
+    document.title = forme ? 'Forme — Grateful Erhis' : frenchCake ? 'The French Cake Company — Grateful Erhis'
       : lumisBrand ? 'Lumis Brand Identity — Grateful Erhis' : beacon ? 'Beacon Trust — Grateful Erhis' : lumis ? 'Lumis Dermatologists â€” Grateful Erhis'
       : projects ? 'Projects — Grateful Erhis'
         : contact ? 'Contact â€” Grateful Erhis' : 'Grateful Erhis â€” Visual Designer';
@@ -39,7 +41,7 @@ export default function App() {
       });
     });
     return () => { mounted = false; cancelAnimationFrame(frame); };
-  }, [resume, projects, contact, lumis, lumisBrand, beacon, frenchCake]);
+  }, [resume, projects, contact, lumis, lumisBrand, beacon, frenchCake, forme]);
   if (resume) return null;
-  return frenchCake ? <FrenchCakeCaseStudy /> : lumisBrand ? <LumisBrandCaseStudy /> : beacon ? <BeaconCaseStudy /> : lumis ? <LumisCaseStudy /> : projects ? <ProjectsPage /> : contact ? <ContactPage /> : <LandingPage />;
+  return forme ? <FormeCaseStudy /> : frenchCake ? <FrenchCakeCaseStudy /> : lumisBrand ? <LumisBrandCaseStudy /> : beacon ? <BeaconCaseStudy /> : lumis ? <LumisCaseStudy /> : projects ? <ProjectsPage /> : contact ? <ContactPage /> : <LandingPage />;
 }

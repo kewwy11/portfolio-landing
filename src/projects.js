@@ -36,4 +36,10 @@ export const projects = [
     alt: 'White Beacon Trust symbol and wordmark on a blue background',
     tags: ['Brand Identity', 'Visual Direction'],
   },
+  {
+    id: 'forme', name: 'Forme', category: 'Branding',
+    image: 'videos/forme-cover-poster.webp', video: 'videos/forme-cover.mp4', height: 430,
+    alt: 'Forme Pilates brand identity film',
+    tags: ['Brand Identity & Strategy', 'Visual Direction'],
+  },
 ];
