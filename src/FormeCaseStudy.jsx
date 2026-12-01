@@ -1,12 +1,18 @@
 import React, { useEffect, useState } from 'react';
 import Media from './Media.jsx';
+import FormeArtwork from './FormeArtwork.jsx';
+import TypeSpecimen from './forme-artwork/TypeSpecimen.jsx';
+import IdentityRationale from './forme-artwork/IdentityRationale.jsx';
+import SocialPosts from './forme-artwork/SocialPosts.jsx';
+import Stories from './forme-artwork/Stories.jsx';
+import FormeWebsiteShowcase from './FormeWebsiteShowcase.jsx';
 import './lumis-brand-case-study.css';
 import './forme-fonts.css';
 import './forme-case-study.css';
 
 const base = import.meta.env.BASE_URL;
 const asset = name => base + 'assets/forme/' + name;
-const sections = [['Hero', 'forme-hero'], ['Project Overview', 'forme-overview'], ['The Identity', 'forme-identity'], ['Social Media', 'forme-social'], ['Digital Experience', 'forme-digital'], ['Visuals and Mockups', 'forme-visuals']];
+const sections = [['Hero', 'forme-hero'], ['Project Overview', 'forme-overview'], ['The Identity', 'forme-identity'], ['Visuals and Mockups', 'forme-visuals'], ['Social Media', 'forme-social'], ['Digital Experience', 'forme-digital']];
 const details = [['Role', 'Brand Designer\nVisual Designer\nBrand Strategist'], ['Timeline', '2 weeks'], ['Team', 'Solo Project'], ['Industry', 'Fitness/Wellness'], ['Skills', 'Strategy\nVisual Identity\nBrand Identity\nAI visual generation']];
 
 function Film({ name, label, width, height }) {
@@ -32,7 +38,7 @@ export default function FormeCaseStudy() {
       const line = Math.min(innerHeight * .35, 240);
       let current = 'forme-hero';
       for (const [, id] of sections) if (document.getElementById(id)?.getBoundingClientRect().top <= line) current = id;
-      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) current = 'forme-visuals';
+      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) current = 'forme-digital';
       setActive(current);
     };
     update();
@@ -75,18 +81,32 @@ export default function FormeCaseStudy() {
         <Film name="identity" label="Forme identity and logo animation" width={555.5} height={700} />
         <Film name="photography" label="Forme photography direction" width={555.5} height={700} />
       </section>
-      <section id="forme-social" data-node-id="270:404" aria-label="Social Media">
+      <section id="forme-brand-film" data-node-id="270:404" aria-label="Social Media">
         <Film name="cover" label="Forme brand visuals and social media" width={1127} height={700} />
       </section>
-      <section id="forme-digital" className="forme-pair" data-node-id="379:1494" aria-label="Digital Experience and Typography">
+      <section id="forme-typography" className="forme-pair" data-node-id="379:1494" aria-label="Digital Experience and Typography">
         <Film name="typography" label="Forme Okine Sans typography animation" width={555.5} height={721} />
-        <div className="forme-type">
-          <div className="forme-type-top"><span>Okine Sans</span><span>Thin</span></div>
-          <div className="forme-type-labels"><p>Uppercase<br />A–Z</p><p>Lowercase<br />a-z</p><p>Primary font<br />Body &amp; Headlines</p></div>
-          <div className="forme-type-sample"><img src={asset('type-aa.png')} alt="Aa in Okine Sans" loading="lazy" /></div>
-        </div>
+        <FormeArtwork width={555.5} height={721} label="Okine Sans typography specimen"><TypeSpecimen /></FormeArtwork>
       </section>
-      <section id="forme-visuals" className="forme-pair" data-node-id="260:225" aria-label="Visuals and Mockups"><Palette /><Palette blue /></section>
+      <section id="forme-palette" className="forme-pair" data-node-id="260:225" aria-label="Visuals and Mockups"><Palette /><Palette blue /></section>
+      <section id="forme-rationale" data-node-id="352:5679" aria-label="Identity design rationale">
+        <FormeArtwork width={1127} height={721} label="Forme logo, colour, layout, typography and photography"><IdentityRationale /></FormeArtwork>
+      </section>
+      <section id="forme-visuals" className="forme-pair" data-node-id="379:1495" aria-label="Brand applications">
+        <Film name="campaign" label="Forme activewear campaign" width={555.5} height={700} />
+        <div className="forme-truck-art"><img src={asset('mockups-imgFormeFitnessTruckInManhattan1.png')} alt="Forme fitness truck in Manhattan" loading="lazy" /></div>
+      </section>
+      <section id="forme-products" className="forme-pair" data-node-id="384:1504" aria-label="Products and brand voice">
+        <div className="forme-bottle-art"><img src={asset('bottles-imgPastelPinkFormBottleCollection1.png')} alt="Forme burgundy and periwinkle water bottles on a pink set" loading="lazy" /></div>
+        <Film name="brand-voice" label="Forme brand personality and tone of voice" width={555.5} height={700} />
+      </section>
+      <section id="forme-social" data-node-id="272:1315" aria-label="Social media posts">
+        <FormeArtwork width={1127} height={696} label="Forme Instagram post designs"><SocialPosts /></FormeArtwork>
+      </section>
+      <section id="forme-stories" data-node-id="272:464" aria-label="Social media stories">
+        <FormeArtwork width={1127} height={765} label="Forme Instagram stories: weekly sessions, class schedule, and community"><Stories /></FormeArtwork>
+      </section>
+      <section id="forme-digital" data-node-id="379:1502" aria-label="Digital Experience"><FormeWebsiteShowcase /></section>
     </main>
   </div>;
 }

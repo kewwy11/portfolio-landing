@@ -19,3 +19,8 @@
   font-display: swap;
   src: url(/assets/forme/manrope-2.ttf) format('truetype');
 }
+@font-face { font-family:'Forme Okine'; src:url('/assets/forme/okine/MADEOkineSansPERSONALUSE-Regular.otf') format('opentype'); font-weight:400; font-display:swap; }
+@font-face { font-family:'Forme Okine'; src:url('/assets/forme/okine/MADEOkineSansPERSONALUSE-Light.otf') format('opentype'); font-weight:300; font-display:swap; }
+@font-face { font-family:'Forme Okine'; src:url('/assets/forme/okine/MADEOkineSansPERSONALUSE-Medium.otf') format('opentype'); font-weight:500; font-display:swap; }
+@font-face { font-family:'Forme Okine'; src:url('/assets/forme/okine/MADEOkineSansPERSONALUSE-Bold.otf') format('opentype'); font-weight:700; font-display:swap; }
+@font-face { font-family:'Forme Dancing Script'; src:url('/assets/forme/DancingScript-Bold.ttf') format('truetype'); font-weight:700; font-display:swap; }

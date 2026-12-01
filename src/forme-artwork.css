@@ -1,0 +1,442 @@
+/* Native CSS for the scale-preserving Forme brand artwork and website mockups. */
+.forme-artwork [data-node-id="349:5232"] p:last-child { text-transform:none; }
+.forme-artwork [data-node-id="272:1779"] p:nth-child(2) { font-family:'Forme Dancing Script',cursive; }
+.forme-artwork [data-node-id="272:629"]{border-top-left-radius:12.365px;border-top-right-radius:12.365px}
+.forme-artwork [data-node-id="272:631"]{border-bottom-left-radius:12.365px;border-bottom-right-radius:12.365px}
+.forme-artwork { position:relative; width:100%; overflow:hidden; isolation:isolate; }
+.forme-artwork-stage { position:absolute; left:0; top:0; transform-origin:top left; }
+.forme-artwork p { margin:0; }
+.forme-artwork img { display:block; }
+.forme-artwork * { border-width:0; }
+.forme-artwork [style], .forme-artwork p { text-box-edge:cap alphabetic; }
+.forme-artwork [data-node-id="349:5240"] { text-box-edge:cap alphabetic; text-box-trim:trim-both; }
+.forme-artwork .fa0{background:#5f0032;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding-bottom:38.453px;padding-top:25.636px;padding-left:12.818px;padding-right:12.818px;position:relative;width:100%;height:100%}
+.forme-artwork .fa1{align-content:stretch;display:flex;align-items:flex-start;justify-content:space-between;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa2{align-content:stretch;display:flex;align-items:center;position:relative;flex-shrink:0}
+.forme-artwork .fa3{align-content:stretch;display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0}
+.forme-artwork .fa4{word-break:break-word;font-family:'Forme Okine';font-weight:400;line-height:17.624px;font-style:normal;position:relative;flex-shrink:0;color:#94adff;font-size:11.216px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa5{word-break:break-word;font-family:'Forme Okine';font-weight:400;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#94adff;font-size:12.818px;text-align:justify;white-space:nowrap}
+.forme-artwork .fa6{align-content:stretch;display:flex;gap:80.111px;align-items:flex-start;justify-content:center;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa7{align-content:stretch;display:flex;flex:1 0 0;align-items:center;min-width:1px;position:relative}
+.forme-artwork .fa8{word-break:break-word;font-family:'Forme Okine';font-weight:400;line-height:0;font-style:normal;position:relative;flex-shrink:0;color:#94adff;font-size:0px;width:104.144px}
+.forme-artwork .fa9{line-height:17.624px;margin-bottom:0;font-size:11.216px;text-transform:uppercase}
+.forme-artwork .fa10{font-family:'Forme Okine';font-weight:300;line-height:17.624px;font-size:11.216px}
+.forme-artwork .fa11{align-content:stretch;display:flex;flex:1 0 0;gap:48.067px;align-items:center;min-width:1px;position:relative}
+.forme-artwork .fa12{word-break:break-word;font-family:'Forme Okine';font-weight:400;line-height:0;font-style:normal;position:relative;flex-shrink:0;color:#94adff;font-size:11.216px;text-transform:uppercase;width:104.144px}
+.forme-artwork .fa13{line-height:17.624px;margin-bottom:0}
+.forme-artwork .fa14{line-height:17.624px}
+.forme-artwork .fa15{height:36.05px;position:relative;flex-shrink:0;width:64.89px}
+.forme-artwork .fa16{border-color:#94adff;border-bottom-width:0.801px;border-style:solid;border-top-width:0.801px;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;padding-top:19.227px;padding-bottom:19.227px;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa17{border-color:#94adff;border-bottom-width:0.801px;border-style:solid;border-top-width:0.801px;align-content:stretch;display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa18{text-box-edge:cap alphabetic;text-box-trim:trim-both;word-break:break-word;flex:1 0 0;font-family:'Forme Okine';font-weight:300;line-height:normal;min-width:1px;font-style:normal;position:relative;color:#94adff;font-size:384.533px;text-align:center}
+.forme-artwork .fa19{background:#5f0032;position:relative;width:100%;height:100%}
+.forme-artwork .fa20{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:50%;top:398px}
+.forme-artwork .fa21{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.02%;display:contents;left:50%;top:62.83%}
+.forme-artwork .fa22{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.03%;display:contents;left:calc(85% + 6.22px);top:65.68%}
+.forme-artwork .fa23{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.03%;left:calc(95% - 53.78px);top:78.51%;width:140.264px}
+.forme-artwork .fa24{position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%}
+.forme-artwork .fa25{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:18.94%;left:calc(85% - 3.16px);top:65.68%;width:226.901px}
+.forme-artwork .fa26{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.02%;left:calc(25% + 45.5px);top:62.83%;width:239.444px}
+.forme-artwork .fa27{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.02%;left:calc(45% + 42.95px);top:63.82%;width:190.908px}
+.forme-artwork .fa28{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.02%;left:calc(75% - 48.6px);top:63.32%;width:283.335px}
+.forme-artwork .fa29{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;bottom:3.02%;left:calc(5% + 63.59px);top:63.82%;width:159.871px}
+.forme-artwork .fa30{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:301px;left:calc(25% + 45.25px);top:398px;width:240px}
+.forme-artwork .fa31{position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%}
+.forme-artwork .fa32{text-box-edge:cap alphabetic;text-box-trim:trim-both;word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:400;line-height:0;left:40px;font-style:normal;color:#ffb3db;font-size:16px;top:40px;letter-spacing:-0.32px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa33{line-height:22px;margin-bottom:0}
+.forme-artwork .fa34{line-height:22px}
+.forme-artwork .fa35{text-box-edge:cap alphabetic;text-box-trim:trim-both;word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:0;left:calc(70% - 6.9px);color:#ffb3db;font-size:14px;top:40px;letter-spacing:-0.28px;width:310px;white-space:pre-wrap}
+.forme-artwork .fa36{line-height:normal;margin-bottom:0}
+.forme-artwork .fa37{line-height:normal}
+.forme-artwork .fa38{background:#ffb3db;position:relative;width:100%;height:100%}
+.forme-artwork .fa39{--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:9.921px;height:695.695px;align-items:flex-start;left:0;right:0;top:calc(50% - 0.15px)}
+.forme-artwork .fa40{align-content:stretch;display:flex;gap:9.921px;align-items:center;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa41{height:342.887px;position:relative;flex-shrink:0;width:274.31px}
+.forme-artwork .fa42{height:342.887px;overflow:clip;position:relative;flex-shrink:0;width:274.31px}
+.forme-artwork .fa43{position:absolute;inset:-18.22% -43.33% -7.41% -36.2%}
+.forme-artwork .fa44{word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:400;line-height:0;left:calc(50% - 57.4px);font-style:normal;color:#fff7de;font-size:0px;top:calc(50% - 50.8px);letter-spacing:-0.3657px;text-transform:uppercase;width:115.058px;white-space:pre-wrap}
+.forme-artwork .fa45{font-family:'Forme Okine';font-weight:700;line-height:20.319px;margin-bottom:0;font-size:18.287px}
+.forme-artwork .fa46{font-family:'Forme Okine';font-weight:700;font-size:18.287px}
+.forme-artwork .fa47{line-height:20.319px;color:#fff7de}
+.forme-artwork .fa48{line-height:20.319px}
+.forme-artwork .fa49{position:absolute;inset:85.33% 33.61% 8.5% 33.61%}
+.forme-artwork .fa50{background:#94adff;height:342.887px;overflow:clip;position:relative;flex-shrink:0;width:274.31px}
+.forme-artwork .fa51{position:absolute;display:contents;inset:10.15% 73.89% 74.3% 10%}
+.forme-artwork .fa52{position:absolute;inset:10.15% 80.86% 76.12% 10%}
+.forme-artwork .fa53{position:absolute;inset:-5.64% -10.61% -5.64% -10.59%}
+.forme-artwork .fa54{display:block;max-width:none;width:100%;height:100%}
+.forme-artwork .fa55{position:absolute;inset:12.66% 73.89% 74.3% 15.98%}
+.forme-artwork .fa56{position:absolute;inset:-5.94% -9.58% -5.94% -9.56%}
+.forme-artwork .fa57{position:absolute;display:contents;inset:10.41% 74.21% 74.55% 10.32%}
+.forme-artwork .fa58{position:absolute;inset:10.41% 81.19% 76.38% 10.32%}
+.forme-artwork .fa59{position:absolute;inset:-0.98% -1.9%}
+.forme-artwork .fa60{position:absolute;inset:12.92% 74.21% 74.55% 16.31%}
+.forme-artwork .fa61{position:absolute;inset:-1.03% -1.7%}
+.forme-artwork .fa62{position:absolute;display:contents;inset:74.21% 10.81% 7.27% 73.87%}
+.forme-artwork .fa63{position:absolute;display:flex;inset:74.21% 10.81% 7.27% 73.87%;align-items:center;justify-content:center}
+.forme-artwork .fa64{flex:none;height:hypot(31.0899cqw,89.5221cqh);rotate:-12.94deg;width:hypot(68.9101cqw,-10.4779cqh)}
+.forme-artwork .fa65{position:relative;width:100%;height:100%}
+.forme-artwork .fa66{position:absolute;inset:-3.13% -6.15%}
+.forme-artwork .fa67{position:absolute;display:flex;inset:74.53% 11.21% 7.59% 74.27%;align-items:center;justify-content:center}
+.forme-artwork .fa68{flex:none;height:hypot(31.7666cqw,89.813cqh);rotate:-12.94deg;width:hypot(68.2334cqw,-10.187cqh)}
+.forme-artwork .fa69{position:absolute;inset:-0.81% -1.63%}
+.forme-artwork .fa70{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:5.08px;align-items:flex-start;left:50%;top:50%;width:154.934px}
+.forme-artwork .fa71{word-break:break-word;font-family:'Forme Okine';font-weight:700;line-height:22.859px;min-width:100%;font-style:normal;position:relative;flex-shrink:0;color:#5f0032;font-size:22.859px;letter-spacing:-0.4572px;text-transform:uppercase;width:min-content}
+.forme-artwork .fa72{align-content:stretch;display:flex;gap:2.54px;align-items:center;position:relative;flex-shrink:0}
+.forme-artwork .fa73{word-break:break-word;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#5f0032;font-size:8.128px;white-space:nowrap}
+.forme-artwork .fa74{height:0;position:relative;flex-shrink:0;width:14.477px}
+.forme-artwork .fa75{position:absolute;inset:-2.81px -2.63% -2.81px 0}
+.forme-artwork .fa76{position:absolute;display:contents;inset:15.11% 12.45% 73.51% 66.39%}
+.forme-artwork .fa77{position:absolute;display:flex;inset:15.11% 12.45% 73.51% 66.39%;align-items:center;justify-content:center}
+.forme-artwork .fa78{flex:none;height:hypot(8.75842cqw,77.0307cqh);rotate:-9.6deg;width:hypot(91.2416cqw,-22.9693cqh)}
+.forme-artwork .fa79{position:absolute;inset:-5.95% -3.38%}
+.forme-artwork .fa80{position:absolute;display:flex;inset:15.31% 12.7% 73.71% 66.64%;align-items:center;justify-content:center}
+.forme-artwork .fa81{flex:none;height:hypot(8.61845cqw,76.7171cqh);rotate:-9.6deg;width:hypot(91.3815cqw,-23.2829cqh)}
+.forme-artwork .fa82{position:absolute;inset:-1.03% -0.57%}
+.forme-artwork .fa83{position:absolute;display:contents;inset:78.3% 68.01% 6.71% 10.83%}
+.forme-artwork .fa84{position:absolute;display:flex;inset:83.81% 71.52% 7.97% 12.47%;align-items:center;justify-content:center}
+.forme-artwork .fa85{flex:none;height:hypot(-11.5969cqw,53.3207cqh);rotate:18.72deg;width:hypot(88.4031cqw,46.6793cqh)}
+.forme-artwork .fa86{position:absolute;inset:-15.72% -6.09% -15.72% -6.08%}
+.forme-artwork .fa87{position:absolute;display:contents;inset:84.21% 72.84% 8.23% 13.78%}
+.forme-artwork .fa88{position:absolute;display:flex;inset:84.3% 81.73% 10.63% 13.78%;align-items:center;justify-content:center}
+.forme-artwork .fa89{flex:none;height:hypot(-41.1267cqw,85.8812cqh);rotate:18.72deg;width:hypot(58.8733cqw,14.1188cqh)}
+.forme-artwork .fa90{position:absolute;inset:-15.82% -32.6% -15.82% -32.61%}
+.forme-artwork .fa91{position:absolute;display:flex;inset:85.02% 78.87% 10.27% 16.93%;align-items:center;justify-content:center}
+.forme-artwork .fa92{flex:none;height:hypot(-40.7276cqw,85.6799cqh);rotate:18.72deg;width:hypot(59.2724cqw,14.3201cqh)}
+.forme-artwork .fa93{position:absolute;inset:-17.07% -34.62% -17.06% -34.6%}
+.forme-artwork .fa94{position:absolute;display:flex;inset:85.85% 75.75% 9.41% 19.98%;align-items:center;justify-content:center}
+.forme-artwork .fa95{flex:none;height:hypot(-40.0897cqw,85.3518cqh);rotate:18.72deg;width:hypot(59.9103cqw,14.6482cqh)}
+.forme-artwork .fa96{position:absolute;inset:-17.04% -33.65% -17.04% -33.64%}
+.forme-artwork .fa97{position:absolute;display:flex;inset:86.81% 72.93% 8.24% 22.65%;align-items:center;justify-content:center}
+.forme-artwork .fa98{flex:none;height:hypot(-40.4597cqw,85.5431cqh);rotate:18.72deg;width:hypot(59.5403cqw,14.4569cqh)}
+.forme-artwork .fa99{position:absolute;inset:-16.3% -32.68%}
+.forme-artwork .fa100{position:absolute;display:contents;inset:84.13% 70.54% 6.73% 10.98%}
+.forme-artwork .fa101{position:absolute;display:flex;inset:84.13% 84.61% 10.55% 10.98%;align-items:center;justify-content:center}
+.forme-artwork .fa102{flex:none;height:hypot(-44.6512cqw,87.5383cqh);rotate:18.72deg;width:hypot(55.3488cqw,12.4617cqh)}
+.forme-artwork .fa103{position:absolute;inset:-14.8% -35.17% -14.8% -35.22%}
+.forme-artwork .fa104{position:absolute;display:flex;inset:88.05% 70.59% 6.75% 24.93%;align-items:center;justify-content:center}
+.forme-artwork .fa105{flex:none;height:hypot(-42.7358cqw,86.6638cqh);rotate:18.72deg;width:hypot(57.2642cqw,13.3362cqh)}
+.forme-artwork .fa106{position:absolute;inset:-15.27% -33.62% -15.27% -33.63%}
+.forme-artwork .fa107{position:absolute;display:contents;inset:78.3% 68.01% 9.74% 12.12%}
+.forme-artwork .fa108{position:absolute;display:flex;inset:78.3% 68.01% 9.74% 12.12%;align-items:center;justify-content:center}
+.forme-artwork .fa109{flex:none;height:hypot(-15.8261cqw,62.0804cqh);rotate:18.72deg;width:hypot(84.1739cqw,37.9196cqh)}
+.forme-artwork .fa110{position:absolute;inset:-9.28% -5.15%}
+.forme-artwork .fa111{position:absolute;display:contents;inset:80.98% 73.93% 15.7% 19.36%}
+.forme-artwork .fa112{position:absolute;display:flex;inset:80.99% 73.93% 15.7% 19.36%;align-items:center;justify-content:center}
+.forme-artwork .fa113{flex:none;height:hypot(-10.6946cqw,51.0466cqh);rotate:18.72deg;width:hypot(89.3054cqw,48.9534cqh)}
+.forme-artwork .fa114{position:absolute;inset:-40.67% -14.38% -40.68% -14.37%}
+.forme-artwork .fa115{position:absolute;inset:-2.64% -5.43%}
+.forme-artwork .fa116{position:absolute;inset:-2.85% -5.78% -2.84% -5.76%}
+.forme-artwork .fa117{position:absolute;inset:-2.84% -5.61% -2.84% -5.6%}
+.forme-artwork .fa118{position:absolute;inset:-2.71% -5.44% -2.72% -5.45%}
+.forme-artwork .fa119{position:absolute;inset:-2.47% -5.86% -2.47% -5.87%}
+.forme-artwork .fa120{position:absolute;inset:-2.54% -5.6% -2.55% -5.61%}
+.forme-artwork .fa121{position:absolute;inset:-1.55% -0.86%}
+.forme-artwork .fa122{position:absolute;inset:-6.77% -2.4% -6.78% -2.39%}
+.forme-artwork .fa123{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:700;line-height:0;left:calc(50% + 0.39px);font-style:normal;color:#fff7de;font-size:0px;text-align:center;top:calc(50% - 25.14px);letter-spacing:-0.3176px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa124{margin-bottom:0;font-size:15.881px}
+.forme-artwork .fa125{line-height:16.763px}
+.forme-artwork .fa126{line-height:16.763px;color:#fff7de}
+.forme-artwork .fa127{font-family:'Forme Manrope';font-weight:700;font-weight:700;line-height:16.763px;margin-bottom:0;font-size:16.41px}
+.forme-artwork .fa128{line-height:16.763px;font-size:15.881px}
+.forme-artwork .fa129{position:absolute;inset:0;max-width:none;object-position:bottom;pointer-events:none;width:100%;height:100%}
+.forme-artwork .fa130{background:#5f0032;height:342.887px;overflow:clip;position:relative;flex-shrink:0;width:274.31px}
+.forme-artwork .fa131{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:215.638px;left:calc(50% + 0.13px);top:calc(50% + 0.13px);width:181.603px}
+.forme-artwork .fa132{position:absolute;display:contents;inset:7.48% 12.03% 70.23% 71.76%}
+.forme-artwork .fa133{position:absolute;display:flex;inset:8.88% 22.75% 90.68% 76.38%;align-items:center;justify-content:center}
+.forme-artwork .fa134{flex:none;height:hypot(8.79451cqw,73.2205cqh);rotate:-10.64deg;width:hypot(91.2055cqw,-26.7795cqh)}
+.forme-artwork .fa135{position:absolute;inset:-3.51% -15.17% -29.78% -13.88%}
+.forme-artwork .fa136{position:absolute;display:flex;inset:7.48% 12.03% 70.23% 71.76%;align-items:center;justify-content:center}
+.forme-artwork .fa137{flex:none;height:hypot(29.81cqw,92.3329cqh);rotate:-10.64deg;width:hypot(70.19cqw,-7.6671cqh)}
+.forme-artwork .fa138{position:absolute;inset:-4.34% -9.81% -4.34% -9.82%}
+.forme-artwork .fa139{position:absolute;display:flex;inset:7.83% 12.48% 70.58% 72.2%;align-items:center;justify-content:center}
+.forme-artwork .fa140{flex:none;height:hypot(30.6175cqw,92.5997cqh);rotate:-10.64deg;width:hypot(69.3825cqw,-7.40032cqh)}
+.forme-artwork .fa141{position:absolute;inset:-0.74% -1.76% -0.74% -1.75%}
+.forme-artwork .fa142{position:absolute;display:contents;inset:72.96% 72.73% 10.06% 6.67%}
+.forme-artwork .fa143{position:absolute;display:contents;inset:79.37% 72.73% 10.05% 12.61%}
+.forme-artwork .fa144{position:absolute;inset:79.37% 72.73% 10.05% 12.61%}
+.forme-artwork .fa145{position:absolute;inset:-6.21% -5.61% -6.21% -5.59%}
+.forme-artwork .fa146{position:absolute;inset:79.59% 73.01% 10.27% 12.88%}
+.forme-artwork .fa147{position:absolute;inset:-1.09% -0.97%}
+.forme-artwork .fa148{position:absolute;display:contents;inset:72.96% 78.67% 16.46% 6.67%}
+.forme-artwork .fa149{position:absolute;inset:72.96% 78.67% 16.46% 6.67%}
+.forme-artwork .fa150{position:absolute;inset:-6.21% -5.61% -6.21% -5.6%}
+.forme-artwork .fa151{position:absolute;inset:73.18% 78.94% 16.68% 6.94%}
+.forme-artwork .fa152{position:absolute;inset:-1.09% -0.97% -1.09% -0.96%}
+.forme-artwork .fa153{--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;gap:10px;height:593.537px;align-items:center;left:68px;top:calc(50% + 0.27px);width:1699px}
+.forme-artwork .fa154{height:593.537px;overflow:clip;position:relative;flex-shrink:0;width:333.865px}
+.forme-artwork .fa155{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:50%;top:16.69px}
+.forme-artwork .fa156{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:0;left:50%;top:16.69px;width:309.134px}
+.forme-artwork .fa157{position:absolute;inset:-1.08px -0.35%}
+.forme-artwork .fa158{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:12.37px;top:26.89px}
+.forme-artwork .fa159{position:relative;flex-shrink:0;width:30.913px;height:30.913px}
+.forme-artwork .fa160{align-content:stretch;display:flex;flex-direction:column;gap:1.546px;align-items:flex-start;position:relative;flex-shrink:0}
+.forme-artwork .fa161{word-break:break-word;font-family:'Forme Manrope';font-weight:700;font-weight:700;line-height:normal;min-width:100%;position:relative;flex-shrink:0;font-size:11.129px;color:white;width:min-content}
+.forme-artwork .fa162{align-content:stretch;display:flex;gap:3.091px;align-items:center;position:relative;flex-shrink:0}
+.forme-artwork .fa163{height:4.328px;position:relative;flex-shrink:0;width:4.946px}
+.forme-artwork .fa164{position:absolute;inset:-17.86% -15.63% -17.86% -15.62%}
+.forme-artwork .fa165{align-content:stretch;display:flex;gap:1.855px;align-items:center;position:relative;flex-shrink:0}
+.forme-artwork .fa166{word-break:break-word;font-family:'Forme Manrope';font-weight:600;font-weight:600;line-height:normal;position:relative;flex-shrink:0;font-size:7.419px;color:white;white-space:nowrap}
+.forme-artwork .fa167{position:relative;flex-shrink:0;width:0.927px;height:0.927px}
+.forme-artwork .fa168{word-break:break-word;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#d9d9d9;font-size:7.419px;white-space:nowrap}
+.forme-artwork .fa169{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:calc(100% - 54.41px);top:33.39px}
+.forme-artwork .fa170{position:relative;flex-shrink:0;width:14.838px;height:14.838px}
+.forme-artwork .fa171{position:relative;flex-shrink:0;width:19.785px;height:19.785px}
+.forme-artwork .fa172{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:7.419px;align-items:center;left:calc(50% + 0.15px);color:#fff7de;text-align:center;top:calc(50% + 0.15px);text-transform:uppercase;width:200.628px}
+.forme-artwork .fa173{font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:normal;position:relative;flex-shrink:0;font-size:11.129px;letter-spacing:-0.2226px;width:100%}
+.forme-artwork .fa174{font-family:'Forme Okine';font-weight:900;line-height:37.096px;font-style:normal;position:relative;flex-shrink:0;font-size:39.569px;letter-spacing:-0.7914px;width:100%}
+.forme-artwork .fa175{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:400;line-height:normal;left:calc(50% - 0.01px);font-style:normal;color:#fff7de;font-size:9.892px;text-align:center;top:547.17px;white-space:nowrap}
+.forme-artwork .fa176{background:#5f0032;height:593.537px;overflow:clip;position:relative;flex-shrink:0;width:333.865px}
+.forme-artwork .fa177{position:absolute;display:flex;inset:-30.63% -83.67% -25.04% -87.46%;align-items:center;justify-content:center}
+.forme-artwork .fa178{flex:none;height:hypot(-41.9483cqw,-37.2525cqh);rotate:132.19deg;width:hypot(-58.0517cqw,62.7475cqh)}
+.forme-artwork .fa179{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:500;line-height:0;left:50%;font-style:normal;color:#fff7de;font-size:24.731px;text-align:center;top:91.19px;letter-spacing:-0.4946px;text-transform:uppercase;width:121.799px}
+.forme-artwork .fa180{line-height:21.639px;margin-bottom:0}
+.forme-artwork .fa181{line-height:21.639px}
+.forme-artwork .fa182{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:7.419px;align-items:flex-start;line-height:normal;left:calc(50% + 9.43px);color:#fff7de;text-align:center;top:calc(50% + 42.88px);width:250.708px}
+.forme-artwork .fa183{align-content:stretch;display:flex;flex-direction:column;gap:4.358px;align-items:center;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa184{font-family:'Forme Okine';font-weight:500;font-style:normal;position:relative;flex-shrink:0;font-size:8.172px;letter-spacing:-0.1634px;text-transform:uppercase;width:100%}
+.forme-artwork .fa185{align-content:stretch;display:flex;flex-direction:column;font-family:'Forme Manrope';font-weight:400;font-weight:400;gap:2.724px;align-items:center;position:relative;flex-shrink:0;font-size:7.082px;letter-spacing:-0.1416px;width:100%}
+.forme-artwork .fa186{position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa187{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;left:57.55px;color:#fff7de;font-size:8.656px;text-align:center;top:563.24px;letter-spacing:-0.1731px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa188{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;left:calc(80% + 14.95px);color:#fff7de;font-size:8.656px;text-align:center;top:563.24px;letter-spacing:-0.1731px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa189{position:absolute;display:contents;left:12.37px;top:16.69px}
+.forme-artwork .fa190{word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:900;line-height:0;left:calc(30% - 81.61px);font-style:normal;color:#fff7de;font-size:39.569px;top:calc(50% - 194.45px);letter-spacing:-0.7914px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa191{line-height:37.096px;margin-bottom:0;white-space:pre}
+.forme-artwork .fa192{line-height:37.096px;white-space:pre}
+.forme-artwork .fa193{word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:normal;left:calc(60% + 2.16px);color:#fff7de;font-size:11.129px;top:271.73px;letter-spacing:-0.2226px;text-transform:uppercase;width:112.834px}
+.forme-artwork .fa194{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;background:rgba(255,255,255,0.1);align-content:stretch;display:flex;gap:4.946px;align-items:center;justify-content:center;left:calc(50% - 0.16px);padding-left:7.419px;padding-right:7.419px;padding-top:9.892px;padding-bottom:9.892px;border-radius:6.183px;top:524.29px}
+.forme-artwork .fa195{overflow:clip;position:relative;flex-shrink:0;width:9.892px;height:9.892px}
+.forme-artwork .fa196{position:absolute;inset:0.12% -0.01% 0.09% 0}
+.forme-artwork .fa197{text-box-edge:cap alphabetic;text-box-trim:trim-both;word-break:break-word;font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#fff7de;font-size:9.892px;text-wrap:balance;letter-spacing:-0.1978px;white-space:nowrap}
+.forme-artwork .fa198{word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:normal;left:calc(50% - 39.88px);color:#fff7de;font-size:11.129px;top:463.39px;letter-spacing:-0.2226px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa199{word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:normal;left:18.55px;color:#fff7de;font-size:11.129px;top:357.98px;letter-spacing:-0.2226px;text-transform:uppercase;width:63.063px}
+.forme-artwork .fa200{position:absolute;inset:0;pointer-events:none}
+.forme-artwork .fa201{position:absolute;max-width:none;object-fit:cover;width:100%;height:100%}
+.forme-artwork .fa202{position:absolute;background:rgba(0,0,0,0.1);inset:0}
+.forme-artwork .fa203{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:16.693px;align-items:center;left:50%;top:calc(50% + 0.15px);width:211.448px}
+.forme-artwork .fa204{word-break:break-word;align-content:stretch;display:flex;flex-direction:column;gap:3.091px;align-items:center;justify-content:center;line-height:normal;position:relative;flex-shrink:0;color:#fff7de;text-align:center;width:100%}
+.forme-artwork .fa205{font-family:'Forme Manrope';font-weight:500;font-weight:500;position:relative;flex-shrink:0;font-size:19.785px;letter-spacing:-0.3957px;width:100%}
+.forme-artwork .fa206{text-box-edge:cap alphabetic;text-box-trim:trim-both;font-family:'Forme Okine';font-weight:700;font-style:normal;position:relative;flex-shrink:0;font-size:22.258px;letter-spacing:-0.4452px;text-transform:uppercase;width:100%}
+.forme-artwork .fa207{align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;position:relative;border-radius:6.183px;flex-shrink:0;width:171.878px}
+.forme-artwork .fa208{background:#5f0032;align-content:stretch;display:flex;height:31.532px;align-items:center;justify-content:center;padding:7.419px;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa209{word-break:break-word;font-family:'Forme Okine';font-weight:400;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#fff7de;font-size:7.419px;text-align:center;letter-spacing:-0.1484px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa210{background:#fff7de;align-content:stretch;display:flex;flex-direction:column;gap:7.419px;height:138.492px;align-items:flex-start;padding:7.419px;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa211{background:#f5edd1;border-color:#e7e7e7;border-bottom-width:0.155px;border-style:solid;align-content:stretch;display:flex;flex:1 0 0;gap:6.183px;align-items:center;min-height:1px;padding-left:14.838px;padding-right:14.838px;padding-top:7.419px;padding-bottom:7.419px;position:relative;border-radius:6.183px;width:100%}
+.forme-artwork .fa212{background:#d9d9d9;position:relative;border-radius:0.927px;flex-shrink:0;width:9.892px;height:9.892px}
+.forme-artwork .fa213{word-break:break-word;align-content:stretch;display:flex;font-family:'Forme Manrope';font-weight:500;font-weight:500;gap:4.946px;align-items:center;line-height:normal;position:relative;flex-shrink:0;font-size:9.892px;letter-spacing:-0.1978px;white-space:nowrap}
+.forme-artwork .fa214{position:relative;flex-shrink:0;color:black}
+.forme-artwork .fa215{text-box-edge:cap alphabetic;text-box-trim:trim-both;position:relative;flex-shrink:0;color:#666264}
+.forme-artwork .fa216{position:relative;flex-shrink:0;color:#666264}
+.forme-artwork .fa217{background:#f5edd1;align-content:stretch;display:flex;flex:1 0 0;gap:6.183px;align-items:center;min-height:1px;padding-left:14.838px;padding-right:14.838px;padding-top:7.419px;padding-bottom:7.419px;position:relative;border-radius:6.183px;width:100%}
+.forme-artwork .fa218{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:12.36px;top:26.89px}
+.forme-artwork .fa219{background:white;height:593.537px;overflow:clip;position:relative;flex-shrink:0;width:333.865px}
+.forme-artwork .fa220{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;background:white;height:197.846px;left:50%;overflow:clip;top:0;width:333.865px}
+.forme-artwork .fa221{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:436.112px;left:calc(50% - 0.13px);top:-43.28px;width:348.455px}
+.forme-artwork .fa222{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:279.46px;top:33.39px}
+.forme-artwork .fa223{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;background:white;height:197.846px;left:50%;overflow:clip;top:50%;width:333.865px}
+.forme-artwork .fa224{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:638.312px;left:calc(50% + 0.01px);top:calc(50% - 14.4px);width:359.241px}
+.forme-artwork .fa225{word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:500;line-height:normal;left:calc(50% - 62.45px);font-style:normal;color:#fff7de;font-size:14.838px;top:calc(50% - 9.58px);letter-spacing:-0.2968px;text-transform:uppercase;white-space:nowrap}
+.forme-artwork .fa226{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;background:white;bottom:0;height:197.846px;left:50%;overflow:clip;width:333.865px}
+.forme-artwork .fa227{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:489.153px;left:calc(50% + 0.11px);top:calc(50% + 0.05px);width:366.865px}
+.forme-artwork .fa228{background:#fff7de;position:relative;width:100%;height:100%}
+.forme-artwork .fa229{position:absolute;background:#fff7de;height:598.878px;left:0;overflow:clip;top:0;width:947.675px}
+.forme-artwork .fa230{position:absolute;height:567.289px;left:15.79px;overflow:clip;top:15.79px;width:452.778px}
+.forme-artwork .fa231{position:absolute;inset:2.55% 81.54% 94.53% 2.91%}
+.forme-artwork .fa232{position:absolute;height:134.254px;left:calc(33.33% + 26.43px);top:421.19px;width:205.33px}
+.forme-artwork .fa233{position:absolute;border-color:#fff7de;border-width:6.581px;border-style:solid;inset:0}
+.forme-artwork .fa234{position:absolute;height:567.289px;left:calc(50% + 6.74px);overflow:clip;top:27.64px;width:451.462px}
+.forme-artwork .fa235{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:35.538px;align-items:center;left:calc(50% + 0.27px);top:calc(50% + 0.36px);width:219.15px}
+.forme-artwork .fa236{word-break:break-word;align-content:stretch;display:flex;flex-direction:column;gap:21.059px;align-items:center;position:relative;flex-shrink:0;color:#5f0032;text-align:center;width:100%}
+.forme-artwork .fa237{font-family:'Forme Okine';font-weight:700;line-height:42.119px;min-width:100%;font-style:normal;position:relative;flex-shrink:0;font-size:47.384px;letter-spacing:-0.9477px;text-transform:uppercase;width:min-content}
+.forme-artwork .fa238{font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:15.795px;position:relative;flex-shrink:0;font-size:10.53px;letter-spacing:-0.2106px;width:180.98px}
+.forme-artwork .fa239{border-color:#5f0032;border-width:1.316px;border-style:solid;overflow:clip;position:relative;border-radius:197.432px;flex-shrink:0;width:105.297px;height:105.297px}
+.forme-artwork .fa240{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:600;font-weight:600;line-height:normal;left:calc(50% + 0.63px);color:#5f0032;font-size:10.53px;text-align:center;top:calc(50% - 6.89px);letter-spacing:-0.2106px;white-space:nowrap}
+.forme-artwork .fa241{position:absolute;height:6.581px;left:429.09px;top:1.97px;width:21.389px}
+.forme-artwork .fa242{position:absolute;inset:-15% -4.62%}
+.forme-artwork .fa243{position:absolute;display:flex;height:127.534px;align-items:center;justify-content:center;left:775.25px;top:348.04px;width:129.577px}
+.forme-artwork .fa244{flex:none;rotate:-23.63deg}
+.forme-artwork .fa245{height:95.632px;position:relative;width:99.596px}
+.forme-artwork .fa246{position:absolute;height:95.632px;left:0;top:0;width:99.596px}
+.forme-artwork .fa247{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.02px);top:0}
+.forme-artwork .fa248{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:95.632px;left:calc(50% - 0.02px);top:0;width:99.596px}
+.forme-artwork .fa249{position:absolute;inset:-3.81% -3.66%}
+.forme-artwork .fa250{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:93.194px;left:calc(50% - 0.02px);top:1.22px;width:97.135px}
+.forme-artwork .fa251{position:absolute;inset:0 -0.63% -0.65% -0.62%}
+.forme-artwork .fa252{position:absolute;height:77.945px;left:49.36px;top:129.55px;width:75.025px}
+.forme-artwork .fa253{position:absolute;height:77.945px;left:0;top:0;width:75.025px}
+.forme-artwork .fa254{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% + 0.49px);top:0}
+.forme-artwork .fa255{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:77.945px;left:calc(50% + 0.49px);top:0;width:75.024px}
+.forme-artwork .fa256{position:absolute;inset:-4.82% -5.03% -2.5% -2.6%}
+.forme-artwork .fa257{position:absolute;inset:-0.64% -0.67% 0 0}
+.forme-artwork .fa258{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:23.692px;align-items:center;left:50%;top:calc(50% + 25.97px);width:612.04px}
+.forme-artwork .fa259{word-break:break-word;font-family:'Forme Manrope';font-weight:500;font-weight:500;line-height:0;min-width:100%;position:relative;flex-shrink:0;color:#fff7de;font-size:21.059px;text-align:justify;letter-spacing:-0.4212px;width:min-content}
+.forme-artwork .fa260{line-height:30.273px;margin-bottom:0}
+.forme-artwork .fa261{line-height:30.273px}
+.forme-artwork .fa262{background:#94adff;height:52.649px;overflow:clip;position:relative;flex-shrink:0;width:169.792px}
+.forme-artwork .fa263{position:absolute;height:52.649px;left:0;top:0;width:169.792px}
+.forme-artwork .fa264{position:absolute;left:-321.81px;width:347.582px;height:347.582px;top:-236.92px}
+.forme-artwork .fa265{word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:600;font-weight:600;line-height:normal;left:calc(50% - 34.12px);color:#5f0032;font-size:13.162px;text-align:justify;top:calc(50% - 8.88px);letter-spacing:-0.2632px;white-space:nowrap}
+.forme-artwork .fa266{position:absolute;display:flex;height:82.896px;align-items:center;justify-content:center;left:420.53px;top:36.85px;width:92.621px}
+.forme-artwork .fa267{flex:none;rotate:-20.76deg}
+.forme-artwork .fa268{height:59.684px;position:relative;width:76.43px}
+.forme-artwork .fa269{position:absolute;height:59.684px;left:0;top:0;width:76.43px}
+.forme-artwork .fa270{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.17px);top:0}
+.forme-artwork .fa271{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:25.027px;left:calc(50% - 0.31px);top:29.55px;width:64.653px}
+.forme-artwork .fa272{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.23px);top:29.74px}
+.forme-artwork .fa273{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:24.867px;left:calc(50% - 20.45px);top:30.23px;width:12.063px}
+.forme-artwork .fa274{position:absolute;inset:-15.82% -32.61% -15.82% -32.6%}
+.forme-artwork .fa275{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:23.047px;left:calc(50% - 7.19px);top:29.74px;width:11.367px}
+.forme-artwork .fa276{position:absolute;inset:-17.07% -34.62% -17.07% -34.6%}
+.forme-artwork .fa277{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:23.089px;left:calc(50% + 6.9px);top:29.74px;width:11.693px}
+.forme-artwork .fa278{position:absolute;inset:-17.04% -33.65% -17.04% -33.63%}
+.forme-artwork .fa279{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:24.135px;left:calc(50% + 20.01px);top:30.87px;width:12.036px}
+.forme-artwork .fa280{position:absolute;inset:-16.3% -32.69% -16.3% -32.67%}
+.forme-artwork .fa281{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.02px);top:33.1px}
+.forme-artwork .fa282{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:26.582px;left:calc(50% - 32.15px);top:33.1px;width:11.167px}
+.forme-artwork .fa283{position:absolute;inset:-14.8% -35.18% -14.8% -35.21%}
+.forme-artwork .fa284{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:25.764px;left:calc(50% + 31.84px);top:33.85px;width:11.699px}
+.forme-artwork .fa285{position:absolute;inset:-15.27% -33.63% -15.27% -33.61%}
+.forme-artwork .fa286{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:42.404px;left:calc(50% - 0.17px);top:0;width:76.43px}
+.forme-artwork .fa287{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.32px);top:7.09px}
+.forme-artwork .fa288{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:9.672px;left:calc(50% - 0.32px);top:7.09px;width:27.37px}
+.forme-artwork .fa289{position:absolute;inset:-40.67% -14.38% -40.67% -14.37%}
+.forme-artwork .fa290{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:25.027px;left:calc(50% - 0.3px);top:29.55px;width:64.653px}
+.forme-artwork .fa291{position:absolute;inset:-2.64% -5.44% -2.64% -5.43%}
+.forme-artwork .fa292{position:absolute;inset:-2.84% -5.78% -2.85% -5.76%}
+.forme-artwork .fa293{position:absolute;inset:-2.84% -5.62% -2.84% -5.6%}
+.forme-artwork .fa294{position:absolute;inset:-2.72% -5.46% -2.72% -5.44%}
+.forme-artwork .fa295{position:absolute;inset:-2.47% -5.87% -2.47% -5.86%}
+.forme-artwork .fa296{position:absolute;inset:-2.54% -5.61% -2.55% -5.6%}
+.forme-artwork .fa297{position:absolute;inset:-6.78% -2.4% -6.78% -2.39%}
+.forme-artwork .fa298{position:absolute;display:flex;height:96.255px;align-items:center;justify-content:center;left:843.04px;top:115.08px;width:54.867px}
+.forme-artwork .fa299{flex:none;rotate:9.7deg}
+.forme-artwork .fa300{height:90.789px;position:relative;width:40.145px}
+.forme-artwork .fa301{position:absolute;height:90.789px;left:0;top:0;width:40.145px}
+.forme-artwork .fa302{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.4px);top:0}
+.forme-artwork .fa303{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:1.439px;left:calc(50% - 3.16px);top:2.12px;width:2.803px}
+.forme-artwork .fa304{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:90.788px;left:calc(50% - 0.4px);top:0;width:40.145px}
+.forme-artwork .fa305{position:absolute;inset:-4.34% -9.82%}
+.forme-artwork .fa306{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:88.158px;left:calc(50% - 0.4px);top:1.32px;width:37.518px}
+.forme-artwork .fa307{position:absolute;inset:-0.74% -1.75%}
+.forme-artwork .fa308{position:absolute;height:50.404px;left:48.7px;top:407.93px;width:88.844px}
+.forme-artwork .fa309{position:absolute;height:50.404px;left:0;top:0;width:88.844px}
+.forme-artwork .fa310{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;display:contents;left:calc(50% - 0.09px);top:0}
+.forme-artwork .fa311{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:50.403px;left:calc(50% - 0.09px);top:0;width:88.844px}
+.forme-artwork .fa312{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:48.407px;left:calc(50% - 0.1px);top:1px;width:86.842px}
+.forme-artwork .fa313{position:absolute;inset:-1.03% -0.58%}
+.forme-artwork .fa314{background:#fff7de;align-content:stretch;display:flex;flex-direction:column;gap:42.119px;align-items:center;padding-left:15.795px;padding-right:15.795px;padding-top:35.538px;padding-bottom:35.538px;position:relative;width:100%;height:100%}
+.forme-artwork .fa315{word-break:break-word;font-family:'Forme Okine';font-weight:700;line-height:42.119px;font-style:normal;position:relative;flex-shrink:0;color:#5f0032;font-size:47.384px;text-align:center;letter-spacing:-0.9477px;text-transform:uppercase;width:392.89px}
+.forme-artwork .fa316{background:#fff7de;height:345.507px;overflow:clip;position:relative;flex-shrink:0;width:916.086px}
+.forme-artwork .fa317{word-break:break-word;position:absolute;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;left:0;color:#5f0032;top:0;width:916.086px}
+.forme-artwork .fa318{border-color:#d6d4d1;border-bottom-width:0.658px;border-style:solid;border-top-width:0.658px;align-content:stretch;display:flex;align-items:center;padding-top:21.059px;padding-bottom:21.059px;position:relative;flex-shrink:0;width:916.086px}
+.forme-artwork .fa319{text-box-edge:cap alphabetic;text-box-trim:trim-both;flex:1 0 0;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:30.273px;min-width:1px;position:relative;font-size:15.795px;text-align:justify;letter-spacing:-0.3159px}
+.forme-artwork .fa320{text-box-edge:cap alphabetic;text-box-trim:trim-both;flex:1 0 0;font-family:'Forme Okine';font-weight:500;line-height:30.273px;min-width:1px;font-style:normal;position:relative;font-size:23.692px;letter-spacing:-0.4738px;text-transform:uppercase}
+.forme-artwork .fa321{flex:1 0 0;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;min-width:1px;position:relative;font-size:15.795px;letter-spacing:-0.3159px}
+.forme-artwork .fa322{border-color:#d6d4d1;border-bottom-width:0.658px;border-style:solid;align-content:stretch;display:flex;align-items:center;padding-top:21.059px;padding-bottom:21.059px;position:relative;flex-shrink:0;width:916.086px}
+.forme-artwork .fa323{position:absolute;background:rgba(255,255,255,0);height:86.87px;left:0;top:0;width:916.086px}
+.forme-artwork .fa324{position:absolute;background:rgba(255,255,255,0);height:86.212px;left:0;top:86.87px;width:916.086px}
+.forme-artwork .fa325{position:absolute;background:rgba(255,255,255,0);height:86.212px;left:0;top:173.08px;width:916.086px}
+.forme-artwork .fa326{position:absolute;background:rgba(255,255,255,0);height:86.212px;left:0;top:259.29px;width:916.086px}
+.forme-artwork .fa327{background:#ffb3db;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;padding-left:15.795px;padding-right:15.795px;padding-top:31.589px;padding-bottom:31.589px;position:relative;width:100%;height:100%}
+.forme-artwork .fa328{align-content:stretch;display:flex;flex-direction:column;gap:26.324px;align-items:flex-start;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa329{grid-template-columns:max-content;grid-template-rows:max-content;display:inline-grid;line-height:0;place-items:start;position:relative;flex-shrink:0}
+.forme-artwork .fa330{grid-column:1;height:206.646px;margin-left:0;margin-top:0;position:relative;grid-row:1;width:380.386px}
+.forme-artwork .fa331{grid-column:1;height:245.474px;margin-left:0;margin-top:209.93px;position:relative;grid-row:1;width:188.877px}
+.forme-artwork .fa332{grid-column:1;height:245.474px;margin-left:192.17px;margin-top:209.93px;position:relative;grid-row:1;width:188.219px}
+.forme-artwork .fa333{grid-column:1;height:290.226px;margin-left:383.68px;margin-top:0;position:relative;grid-row:1;width:225.731px}
+.forme-artwork .fa334{grid-column:1;height:161.895px;margin-left:383.68px;margin-top:293.51px;position:relative;grid-row:1;width:225.731px}
+.forme-artwork .fa335{grid-column:1;height:144.126px;margin-left:612.7px;margin-top:0;position:relative;grid-row:1;width:302.73px}
+.forme-artwork .fa336{grid-column:1;height:150.707px;margin-left:612.7px;margin-top:304.7px;position:relative;grid-row:1;width:302.73px}
+.forme-artwork .fa337{grid-column:1;height:153.997px;margin-left:612.7px;margin-top:147.41px;position:relative;grid-row:1;width:149.391px}
+.forme-artwork .fa338{grid-column:1;height:153.997px;margin-left:764.72px;margin-top:147.41px;position:relative;grid-row:1;width:150.707px}
+.forme-artwork .fa339{word-break:break-word;font-family:'Forme Okine';font-weight:700;line-height:42.119px;font-style:normal;position:relative;flex-shrink:0;color:#5f0032;font-size:47.384px;letter-spacing:-0.9477px;text-transform:uppercase;width:384.993px}
+.forme-artwork .fa340{align-content:stretch;display:flex;flex-direction:column;gap:21.059px;align-items:flex-start;position:relative;flex-shrink:0;width:375.78px}
+.forme-artwork .fa341{word-break:break-word;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:normal;min-width:100%;position:relative;flex-shrink:0;color:#5f0032;font-size:13.162px;letter-spacing:-0.2632px;width:min-content}
+.forme-artwork .fa342{position:absolute;display:flex;height:105.034px;align-items:center;justify-content:center;left:0;top:275.09px;width:117.357px}
+.forme-artwork .fa343{height:75.623px;position:relative;width:96.842px}
+.forme-artwork .fa344{position:absolute;display:contents;inset:0}
+.forme-artwork .fa345{position:absolute;inset:49.51% 7.88% 8.56% 7.53%}
+.forme-artwork .fa346{position:absolute;inset:-15.72% -6.08%}
+.forme-artwork .fa347{position:absolute;display:contents;inset:49.83% 15.72% 7.69% 15.58%}
+.forme-artwork .fa348{position:absolute;inset:50.65% 68.64% 7.69% 15.58%}
+.forme-artwork .fa349{position:absolute;inset:49.83% 51.75% 11.56% 33.38%}
+.forme-artwork .fa350{position:absolute;inset:-17.07% -34.61%}
+.forme-artwork .fa351{position:absolute;inset:49.83% 33.09% 11.49% 51.61%}
+.forme-artwork .fa352{position:absolute;inset:-17.04% -33.64%}
+.forme-artwork .fa353{position:absolute;inset:51.72% 15.72% 7.84% 68.53%}
+.forme-artwork .fa354{position:absolute;inset:-16.3% -32.69% -16.3% -32.68%}
+.forme-artwork .fa355{position:absolute;display:contents;inset:55.46% 0.46% 0 0.85%}
+.forme-artwork .fa356{position:absolute;inset:55.46% 84.54% 0 0.85%}
+.forme-artwork .fa357{position:absolute;inset:56.71% 0.46% 0.12% 84.23%}
+.forme-artwork .fa358{position:absolute;inset:-15.27% -33.63% -15.27% -33.62%}
+.forme-artwork .fa359{position:absolute;display:contents;inset:0 0 28.95% 0}
+.forme-artwork .fa360{position:absolute;inset:0 0 28.95% 0}
+.forme-artwork .fa361{position:absolute;inset:-9.28% -5.14% -9.28% -5.15%}
+.forme-artwork .fa362{position:absolute;display:contents;inset:11.87% 32.29% 71.92% 31.9%}
+.forme-artwork .fa363{position:absolute;inset:11.87% 32.29% 71.92% 31.9%}
+.forme-artwork .fa364{position:absolute;inset:-40.67% -14.37% -40.67% -14.38%}
+.forme-artwork .fa365{position:absolute;inset:-2.64% -5.43% -2.64% -5.44%}
+.forme-artwork .fa366{position:absolute;inset:-2.84% -5.77%}
+.forme-artwork .fa367{position:absolute;inset:-2.84% -5.61%}
+.forme-artwork .fa368{position:absolute;inset:-2.72% -5.45%}
+.forme-artwork .fa369{position:absolute;inset:-2.54% -5.6%}
+.forme-artwork .fa370{position:absolute;inset:-6.78% -2.4%}
+.forme-artwork .fa371{position:absolute;display:contents;inset:53.63% 1.65% 6.88% 1.67%}
+.forme-artwork .fa372{position:absolute;display:contents;inset:60.15% 1.65% 6.88% 75.66%}
+.forme-artwork .fa373{position:absolute;inset:73.67% 1.65% 6.88% 85.4%}
+.forme-artwork .fa374{position:absolute;inset:60.15% 3.38% 23.65% 75.66%}
+.forme-artwork .fa375{position:absolute;inset:57.14% 60.75% 6.88% 17.14%}
+.forme-artwork .fa376{position:absolute;inset:58.18% 42.41% 6.88% 39.96%}
+.forme-artwork .fa377{position:absolute;display:flex;height:174.263px;align-items:center;justify-content:center;left:calc(75% - 9.21px);top:321.16px;width:177.053px}
+.forme-artwork .fa378{height:130.673px;position:relative;width:136.087px}
+.forme-artwork .fa379{position:absolute;inset:1.28% 1.24% 1.28% 1.23%}
+.forme-artwork .fa380{position:absolute;inset:0 -0.63% -0.65% -0.63%}
+.forme-artwork .fa381{position:absolute;inset:57.66% 15.38% 6.88% 58.46%}
+.forme-artwork .fa382{position:absolute;inset:58.18% 83.57% 6.88% 1.67%}
+.forme-artwork .fa383{word-break:break-word;position:absolute;font-family:'Forme Okine';font-weight:700;inset:7.36% 72.99% 66.25% 1.67%;line-height:39.486px;font-style:normal;color:#fff7de;font-size:42.119px;letter-spacing:-0.8424px;text-transform:uppercase}
+.forme-artwork .fa384{word-break:break-word;position:absolute;font-family:'Forme Manrope';font-weight:500;font-weight:500;inset:7.36% 46.53% 79.45% 41.39%;line-height:0;color:#fff7de;font-size:13.162px;letter-spacing:-0.2632px;white-space:pre-wrap}
+.forme-artwork .fa385{line-height:26.324px;margin-bottom:0}
+.forme-artwork .fa386{line-height:26.324px}
+.forme-artwork .fa387{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:9.214px;align-items:flex-start;left:calc(66.67% + 1.98px);top:44.09px;width:294.174px}
+.forme-artwork .fa388{word-break:break-word;align-content:stretch;display:flex;flex-direction:column;gap:6.581px;align-items:flex-start;position:relative;flex-shrink:0;color:#fff7de;width:100%}
+.forme-artwork .fa389{font-family:'Forme Okine';font-weight:500;line-height:normal;min-width:100%;font-style:normal;position:relative;flex-shrink:0;font-size:15.795px;letter-spacing:-0.3159px;text-transform:uppercase;width:min-content}
+.forme-artwork .fa390{font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:15.795px;position:relative;flex-shrink:0;font-size:11.846px;letter-spacing:-0.2369px;width:228.363px}
+.forme-artwork .fa391{align-content:stretch;display:flex;gap:6.581px;align-items:center;position:relative;flex-shrink:0;width:100%}
+.forme-artwork .fa392{background:#460025;align-content:stretch;display:flex;flex:1 0 0;height:42.119px;align-items:center;min-width:1px;padding:13.162px;position:relative}
+.forme-artwork .fa393{word-break:break-word;font-family:'Forme Manrope';font-weight:400;font-weight:400;line-height:13.162px;position:relative;flex-shrink:0;font-size:10.53px;color:white;letter-spacing:-0.2106px;white-space:nowrap}
+.forme-artwork .fa394{background:#94adff;align-content:stretch;filter:drop-shadow(-2.632px 2.632px 6.581px rgba(48,33,43,0.24));display:flex;height:42.119px;align-items:center;justify-content:center;padding:13.162px;position:relative;flex-shrink:0;width:86.87px}
+.forme-artwork .fa395{word-break:break-word;font-family:'Forme Manrope';font-weight:600;font-weight:600;line-height:13.162px;position:relative;flex-shrink:0;color:#5f0032;font-size:10.53px;letter-spacing:-0.2106px;white-space:nowrap}
+.forme-artwork .fa396{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;align-content:stretch;display:flex;gap:13.162px;align-items:center;left:calc(75% - 14.48px);top:196.12px}
+.forme-artwork .fa397{background:#fff7de;overflow:clip;position:relative;border-radius:65.811px;flex-shrink:0;width:32.905px;height:32.905px}
+.forme-artwork .fa398{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;left:50%;width:10.53px;height:10.53px;top:50%}
+.forme-artwork .fa399{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);--fa-y:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;left:50%;overflow:clip;width:10.53px;height:10.53px;top:50%}
+.forme-artwork .fa400{position:absolute;display:flex;height:125.367px;align-items:center;justify-content:center;left:calc(16.67% + 68.44px);top:374.46px;width:88.219px}
+.forme-artwork .fa401{flex:none;rotate:20.79deg}
+.forme-artwork .fa402{height:114.822px;position:relative;width:50.772px}
+.forme-artwork .fa403{position:absolute;inset:2.34% 53.37% 96.08% 39.64%}
+.forme-artwork .fa404{position:absolute;inset:1.45% 3.27%}
+.forme-artwork .fa405{position:absolute;inset:-0.74% -1.75% -0.75% -1.75%}
+.forme-artwork .fa406{position:absolute;height:78.407px;left:calc(50% + 11.19px);top:318.52px;width:138.203px}
+.forme-artwork .fa407{position:absolute;inset:1.98% 1.13% 1.99% 1.13%}
+.forme-artwork .fa408{position:absolute;inset:-1.03% -0.57% -1.03% -0.58%}
+.forme-artwork .fa409{position:absolute;height:107.812px;left:calc(8.33% + 5.27px);top:404.74px;width:104.639px}
+.forme-artwork .fa410{position:absolute;display:contents;inset:37.73% 0 0 28.83%}
+.forme-artwork .fa411{position:absolute;inset:37.73% 0 0 28.83%}
+.forme-artwork .fa412{position:absolute;inset:-7.42% -6.69% -7.43% -6.69%}
+.forme-artwork .fa413{position:absolute;inset:39.02% 1.33% 1.29% 30.16%}
+.forme-artwork .fa414{position:absolute;inset:-1.3% -1.15%}
+.forme-artwork .fa415{position:absolute;display:contents;inset:0 28.83% 37.73% 0}
+.forme-artwork .fa416{position:absolute;inset:0 28.83% 37.73% 0}
+.forme-artwork .fa417{position:absolute;inset:-7.42% -6.69%}
+.forme-artwork .fa418{position:absolute;inset:1.29% 30.16% 39.02% 1.33%}
+.forme-artwork .fa419{position:absolute;height:100.099px;left:calc(41.67% - 2.63px);top:404.74px;width:82.934px}
+.forme-artwork .fa420{position:absolute;inset:0 43.28% 11.74% 0}
+.forme-artwork .fa421{position:absolute;inset:-5.64% -10.61% -5.64% -10.6%}
+.forme-artwork .fa422{position:absolute;inset:16.17% 0 0 37.14%}
+.forme-artwork .fa423{position:absolute;display:contents;inset:1.67% 2.02% 1.66% 2.01%}
+.forme-artwork .fa424{position:absolute;inset:1.67% 45.29% 13.4% 2.01%}
+.forme-artwork .fa425{position:absolute;inset:17.83% 2.01% 1.66% 39.16%}
+.forme-artwork .fa426{position:absolute;height:110.57px;left:calc(66.67% - 9.21px);top:416.58px;width:110.562px}
+.forme-artwork .fa427{position:absolute;inset:-4.51%}
+.forme-artwork .fa428{position:absolute;inset:1.68% 1.67% 1.68% 1.68%}
+.forme-artwork .fa429{position:absolute;inset:-0.78%}

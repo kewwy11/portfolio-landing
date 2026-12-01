@@ -27,12 +27,13 @@
 .forme-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
 .forme-film { overflow: hidden; background: #5f0032; min-width: 0; }
 .forme-film :is(video,img) { display: block; width: 100%; height: 100%; object-fit: cover; }
-.forme-type { min-width: 0; background: #5f0032; color: #94adff; padding: 4.61% 2.31% 6.92%; display: flex; flex-direction: column; justify-content: space-between; container-type: inline-size; font-family: 'Forme Manrope',sans-serif; }
-.forme-type-top { display: flex; justify-content: space-between; font-size: 2.36cqw; }
-.forme-type-top span:first-child { text-transform: uppercase; font-size: 2.06cqw; }
-.forme-type-labels { display: flex; justify-content: space-between; font-size: 2.06cqw; line-height: 1.57; text-transform: uppercase; }
-.forme-type-sample { border-block: 1px solid #94adff; padding-block: 3.55%; }
-.forme-type-sample img { display: block; width: 100%; height: auto; border-block: 1px solid #94adff; }
+.forme-truck-art, .forme-bottle-art { position:relative; aspect-ratio:555.5/700; overflow:hidden; min-width:0; }
+.forme-truck-art img { position:absolute; left:50%; top:0; translate:-50% 0; width:100.81%; height:100%; object-fit:cover; }
+.forme-bottle-art img { position:absolute; left:50%; top:calc(50% + .5px); translate:-50% -50%; width:100.81%; height:106.71%; object-fit:cover; }
+.forme-website-backdrop { position:absolute; inset:0; }
+.forme-website-gradient { position:absolute; left:-316px; top:0; width:1759px; height:1197px; }
+.forme-website-background { position:absolute; left:0; top:1197px; width:1127px; height:1887px; object-fit:cover; }
+.forme-website-pages { position:absolute; left:90px; top:75px; width:947.675px; }
 .forme-palette-column { min-width: 0; }
 .forme-swatch { aspect-ratio: 555.5/360.381; background: #5f0032; color: #94adff; padding: 2.883%; display: flex; flex-direction: column; justify-content: space-between; container-type: inline-size; font-family: 'Forme Manrope',sans-serif; text-transform: uppercase; }
 .forme-swatch > div { display: flex; justify-content: space-between; font-size: 2.45cqw; line-height: 1.375; }
@@ -47,8 +48,7 @@
  .forme-content { gap:40px; }
  .forme-details { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:24px; }
  .forme-pair { grid-template-columns:1fr; }
- .forme-type { aspect-ratio:555.5/721; }
- .forme-overview { display:grid; grid-template-columns:1fr 1fr; gap:20px; aspect-ratio:auto; padding:20px; }
+  .forme-overview { display:grid; grid-template-columns:1fr 1fr; gap:20px; aspect-ratio:auto; padding:20px; }
  .forme-overview-left,.forme-overview-right,.forme-overview-copy,.forme-credit,.forme-studio { position:static; width:100%; height:auto; }
  .forme-overview-left { grid-column:1; aspect-ratio:383/442; }
  .forme-credit { font-size:11px; grid-column:2; grid-row:1; align-self:start; text-align:right; }

@@ -26,20 +26,20 @@ export const homeProjects = [
     alt: 'Skin analysis interface on a phone resting in blue striped fabric', tags: [],
   },
   {
+    id: 'forme', name: 'Forme', category: 'Branding',
+    image: 'videos/forme-cover-poster.webp', video: 'videos/forme-cover.mp4', height: 421,
+    alt: 'Forme Pilates brand identity film',
+    tags: ['Brand Identity & Strategy', 'Visual Direction'],
+  },
+  {
     id: 'lumis-brand', name: 'Lumis', category: 'Branding',
-    image: 'videos/lumis-brand-reel-poster.jpg', video: 'videos/lumis-brand-reel.mp4', height: 430,
+    image: 'videos/lumis-brand-reel-poster.jpg', video: 'videos/lumis-brand-reel.mp4', height: 373,
     alt: 'Lumis brand identity film', tags: ['Brand Identity & Strategy', 'Visual Direction'],
   },
   {
     id: 'beacon-trust', name: 'Beacon Trust', category: 'Branding',
-    image: 'videos/beacon-cover.gif', height: 430,
+    image: 'videos/beacon-cover.gif', height: 373,
     alt: 'White Beacon Trust symbol and wordmark on a blue background',
     tags: ['Brand Identity', 'Visual Direction'],
-  },
-  {
-    id: 'forme', name: 'Forme', category: 'Branding',
-    image: 'videos/forme-cover-poster.webp', video: 'videos/forme-cover.mp4', height: 430,
-    alt: 'Forme Pilates brand identity film',
-    tags: ['Brand Identity & Strategy', 'Visual Direction'],
   },
 ];

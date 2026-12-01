@@ -25,6 +25,12 @@ export const projects = [
     tags: [],
   },
   {
+    id: 'forme', name: 'Forme', category: 'Branding',
+    image: 'videos/forme-cover-poster.webp', video: 'videos/forme-cover.mp4', height: 430,
+    alt: 'Forme Pilates brand identity film',
+    tags: ['Brand Identity & Strategy', 'Visual Direction'],
+  },
+  {
     id: 'lumis-brand', name: 'Lumis', category: 'Branding',
     image: 'videos/lumis-brand-reel-poster.jpg', video: 'videos/lumis-brand-reel.mp4', height: 430,
     alt: 'Lumis blue brand identity card and stethoscope',
@@ -35,11 +41,5 @@ export const projects = [
     image: 'videos/beacon-cover.gif', video: '', height: 430,
     alt: 'White Beacon Trust symbol and wordmark on a blue background',
     tags: ['Brand Identity', 'Visual Direction'],
-  },
-  {
-    id: 'forme', name: 'Forme', category: 'Branding',
-    image: 'videos/forme-cover-poster.webp', video: 'videos/forme-cover.mp4', height: 430,
-    alt: 'Forme Pilates brand identity film',
-    tags: ['Brand Identity & Strategy', 'Visual Direction'],
   },
 ];
