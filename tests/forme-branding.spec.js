@@ -35,3 +35,29 @@ test('Forme typography retains the Figma lettering, rules, and vertical position
   expect(result.leftBorder).toBe('0px');
   expect(result.rightBorder).toBe('0px');
 });
+
+for (const width of [1440, 390]) {
+  test('overview transparency and continuous website panels at ' + width + 'px', async ({ page }) => {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.goto('/projects/forme');
+    const icon = page.locator('svg.forme-dumbbells');
+    await expect(icon).toBeVisible();
+    await expect(icon.locator('image')).toHaveCount(28);
+    await expect(page.locator('img[src*="overview-dumbbells.png"]')).toHaveCount(0);
+    expect(await icon.evaluate(e => getComputedStyle(e).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
+    const geometry = await page.locator('#forme-digital').evaluate(root => {
+      const top = root.querySelector('.forme-website-top').getBoundingClientRect();
+      const bottom = root.querySelector('.forme-website-bottom').getBoundingClientRect();
+      const gaps = [...root.querySelectorAll('.forme-website-layout')].flatMap(layout => {
+        const panels = [...layout.children].map(e => e.getBoundingClientRect());
+        return panels.slice(1).map((p, i) => p.top - panels[i].bottom);
+      });
+      return { join: bottom.top - top.bottom, gaps, overflow: document.documentElement.scrollWidth > innerWidth };
+    });
+    expect(Math.abs(geometry.join)).toBeLessThan(.05);
+    for (const gap of geometry.gaps) expect(Math.abs(gap)).toBeLessThan(.05);
+    expect(geometry.overflow).toBe(false);
+    const order = await page.locator('.forme-content > section').evaluateAll(sections => sections.slice(-6).map(s => s.dataset.nodeId));
+    expect(order).toEqual(['379:1497', '272:459', '379:1498', '277:2484', '405:3469', '405:3479']);
+  });
+}

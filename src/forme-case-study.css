@@ -30,10 +30,24 @@
 .forme-truck-art, .forme-bottle-art { position:relative; aspect-ratio:555.5/700; overflow:hidden; min-width:0; }
 .forme-truck-art img { position:absolute; left:50%; top:0; translate:-50% 0; width:100.81%; height:100%; object-fit:cover; }
 .forme-bottle-art img { position:absolute; left:50%; top:calc(50% + .5px); translate:-50% -50%; width:100.81%; height:106.71%; object-fit:cover; }
-.forme-website-backdrop { position:absolute; inset:0; }
+.forme-website-top { position:absolute; left:0; top:0; width:1127px; height:1197px; overflow:hidden; }
+.forme-website-bottom { position:absolute; left:0; top:1197px; width:1127px; height:1887px; overflow:hidden; }
 .forme-website-gradient { position:absolute; left:-316px; top:0; width:1759px; height:1197px; }
-.forme-website-background { position:absolute; left:0; top:1197px; width:1127px; height:1887px; object-fit:cover; }
-.forme-website-pages { position:absolute; left:90px; top:75px; width:947.675px; }
+.forme-website-background { position:absolute; inset:0; width:1127px; height:1887px; object-fit:cover; }
+.forme-website-layout { position:absolute; width:947.6754150390625px; height:2955.274169921875px; margin:0; padding:0; }
+.forme-website-panel { position:absolute; left:0; width:100%; margin:0; padding:0; }
+.forme-stationery-pair { gap:19px; }
+.forme-billboard-art { position:relative; width:100%; height:100%; overflow:hidden; background:#c4c4c4; }
+.forme-billboard-art img { position:absolute; left:50%; top:50%; translate:-50% -50%; width:1147px; height:764px; object-fit:cover; }
+.forme-street-art { position:relative; aspect-ratio:1127/767; overflow:hidden; }
+.forme-street-art img { width:100%; height:100%; object-fit:cover; }
+.forme-studios-art { display:flex; gap:16px; width:100%; height:100%; }
+.forme-studios-art > div { position:relative; flex:1; min-width:0; height:884.472px; overflow:hidden; }
+.forme-studios-art > div:first-child img { position:absolute; left:0; top:0; width:700px; height:884px; object-fit:cover; }
+.forme-studios-art > div:last-child img { position:absolute; left:50%; bottom:.47px; translate:-50% 0; width:702px; height:895px; object-fit:cover; }
+.forme-closing-art { position:relative; width:100%; height:100%; }
+.forme-closing-art > img:first-child { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.forme-closing-art > img:last-child { position:absolute; left:calc(50% - .03px); top:calc(50% + .44px); translate:-50% -50%; width:129.936px; height:154px; }
 .forme-palette-column { min-width: 0; }
 .forme-swatch { aspect-ratio: 555.5/360.381; background: #5f0032; color: #94adff; padding: 2.883%; display: flex; flex-direction: column; justify-content: space-between; container-type: inline-size; font-family: 'Forme Manrope',sans-serif; text-transform: uppercase; }
 .forme-swatch > div { display: flex; justify-content: space-between; font-size: 2.45cqw; line-height: 1.375; }

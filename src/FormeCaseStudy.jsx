@@ -6,13 +6,15 @@ import IdentityRationale from './forme-artwork/IdentityRationale.jsx';
 import SocialPosts from './forme-artwork/SocialPosts.jsx';
 import Stories from './forme-artwork/Stories.jsx';
 import FormeWebsiteShowcase from './FormeWebsiteShowcase.jsx';
+import FormeDumbbells from './FormeDumbbells.jsx';
+import FormeFinishingSections from './FormeFinishingSections.jsx';
 import './lumis-brand-case-study.css';
 import './forme-fonts.css';
 import './forme-case-study.css';
 
 const base = import.meta.env.BASE_URL;
 const asset = name => base + 'assets/forme/' + name;
-const sections = [['Hero', 'forme-hero'], ['Project Overview', 'forme-overview'], ['The Identity', 'forme-identity'], ['Visuals and Mockups', 'forme-visuals'], ['Social Media', 'forme-social'], ['Digital Experience', 'forme-digital']];
+const sections = [['Hero', 'forme-hero'], ['Project Overview', 'forme-overview'], ['The Identity', 'forme-identity'], ['Social Media', 'forme-social'], ['Digital Experience', 'forme-digital'], ['Visuals and Mockups', 'forme-mockups']];
 const details = [['Role', 'Brand Designer\nVisual Designer\nBrand Strategist'], ['Timeline', '2 weeks'], ['Team', 'Solo Project'], ['Industry', 'Fitness/Wellness'], ['Skills', 'Strategy\nVisual Identity\nBrand Identity\nAI visual generation']];
 
 function Film({ name, label, width, height }) {
@@ -38,7 +40,7 @@ export default function FormeCaseStudy() {
       const line = Math.min(innerHeight * .35, 240);
       let current = 'forme-hero';
       for (const [, id] of sections) if (document.getElementById(id)?.getBoundingClientRect().top <= line) current = id;
-      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) current = 'forme-digital';
+      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) current = 'forme-mockups';
       setActive(current);
     };
     update();
@@ -72,7 +74,7 @@ export default function FormeCaseStudy() {
           <p>The project explores a different expression of femininity in the fitness industry, exploring something different from the soft, delicate Pilates aesthetic.</p>
           <p>The goal was to develop a distinctive brand identity that celebrates the art of movement and empowers women to feel strong, confident, and feminine.</p></div>
         </div>
-        <img className="forme-dumbbells" src={asset('overview-dumbbells.png')} alt="" loading="lazy" />
+        <FormeDumbbells />
         <p className="forme-credit">Design Princess<span>Visual Designer</span></p>
         <p className="forme-studio">Forme Studios<span>A Pilates Brand</span></p>
         <img className="forme-overview-right" src={asset('overview-imgRectangle122.png')} alt="Woman stretching on a Pilates reformer" loading="lazy" />
@@ -107,6 +109,7 @@ export default function FormeCaseStudy() {
         <FormeArtwork width={1127} height={765} label="Forme Instagram stories: weekly sessions, class schedule, and community"><Stories /></FormeArtwork>
       </section>
       <section id="forme-digital" data-node-id="379:1502" aria-label="Digital Experience"><FormeWebsiteShowcase /></section>
+      <FormeFinishingSections />
     </main>
   </div>;
 }
