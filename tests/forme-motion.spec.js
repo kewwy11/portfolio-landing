@@ -1,5 +1,28 @@
 import { test, expect } from '@playwright/test';
 
+test('palette wipes both cards together and landing buttons animate on entry', async ({ page }) => {
+  await page.goto('/projects/forme');
+  const palette = page.locator('#forme-palette');
+  await palette.scrollIntoViewIfNeeded();
+  await expect(palette.locator('.forme-palette-card')).toHaveCount(2);
+  await expect(palette.locator('.forme-palette-card').first()).toContainText('Plum burgundy');
+  await expect(palette.locator('.forme-palette-card').nth(1)).toContainText('Periwinkle');
+  await expect(palette.locator('.forme-palette-overlay').first()).toBeVisible({ timeout: 5000 });
+  const bothMoving = await palette.locator('.forme-palette-card').evaluateAll(cards => cards.every(card => card.querySelectorAll('.forme-palette-layer.is-incoming.is-moving').length === 2));
+  expect(bothMoving).toBe(true);
+  await expect(palette.locator('.forme-palette-overlay')).toHaveCount(0, { timeout: 4000 });
+  await expect(palette.locator('.forme-palette-card').first()).toContainText('pale pink');
+  await expect(palette.locator('.forme-palette-card').nth(1)).toContainText('Half Dutch White');
+  const rationale = page.locator('#forme-rationale');
+  await rationale.scrollIntoViewIfNeeded();
+  await expect(rationale.locator('[data-node-id="446:2042"]')).toBeVisible();
+  const artwork = await rationale.locator('.forme-rationale-photo, .forme-rationale-graphic').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0));
+  expect(artwork).toBe(true);
+  const send = page.locator('#forme-digital .forme-motion-button.fa394').first();
+  await send.scrollIntoViewIfNeeded();
+  await expect(send).toHaveClass(/is-entering/, { timeout: 2000 });
+});
+
 test('stories pull independently, keep their shape, and cross the loop boundary without a jump', async ({ page }) => {
   test.setTimeout(120000);
   await page.emulateMedia({ reducedMotion: 'no-preference' });

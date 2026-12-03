@@ -13,6 +13,8 @@
 .forme-story-motion { overflow:hidden; }
 .forme-story-window { position:absolute; left:68px; right:0; top:0; height:100%; overflow:hidden; }
 .forme-artwork .forme-story-window .fa153 { left:0; }
+.forme-artwork .fa224 { top:calc(50% + 15.6px); }
+.forme-motion-button.is-entering .forme-button-circles { left:-89.5214%; top:-566.234%; width:267.5005%; }
 .forme-hero-motion { position:relative; width:100%; height:100%; overflow:hidden; background:#fff7de; }
 .forme-hero-design { width:1440px; height:910px; position:relative; transform:scale(.6581079271); transform-origin:top left; }
 .forme-hero-slide { position:absolute; inset:0; }
@@ -37,6 +39,26 @@
 .forme-contact-title img { display:block; width:709px; height:337px; }
 .forme-contact-art [data-node-id="415:5162"] > div { z-index:1; }
 .forme-contact-art { overflow:hidden; }
+.forme-palette-motion { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; width:100%; grid-column:1/-1; }
+.forme-palette-card { position:relative; width:100%; aspect-ratio:555.5/720.762; overflow:hidden; }
+.forme-palette-overlay { position:absolute; inset:0; pointer-events:none; }
+.forme-palette-top-mask,.forme-palette-photo-mask { position:relative; height:50%; width:100%; overflow:hidden; }
+.forme-palette-layer { width:100%; height:100%; }
+.forme-palette-layer.is-incoming { transform:translateY(100%); }
+.forme-palette-layer.is-incoming.is-moving { transform:translateY(0); transition:transform 1250ms cubic-bezier(.48,0,.52,1); }
+.forme-palette-info { box-sizing:border-box; width:100%; height:100%; padding:2.883%; display:flex; flex-direction:column; justify-content:space-between; font:400 clamp(8px,1.16vw,16px)/1.375 'Forme Okine',sans-serif; text-transform:uppercase; }
+.forme-palette-info > div { display:flex; justify-content:space-between; gap:8px; }
+.forme-palette-info p { margin:0; }
+.forme-palette-info p:last-child { text-align:right; }
+.forme-palette-photo-mask img { display:block; width:100%; height:100%; object-fit:cover; }
+.forme-rationale-art { position:relative; width:100%; height:100%; background:#5f0032; color:#ffb3db; }
+.forme-rationale-label { position:absolute; left:40px; top:40px; font:400 16px/22px 'Forme Okine',sans-serif; letter-spacing:-.32px; text-transform:uppercase; }
+.forme-rationale-copy { position:absolute; left:782px; top:40px; width:310px; font:400 14px/normal 'Forme Manrope',sans-serif; letter-spacing:-.28px; }
+.forme-rationale-copy p { margin:0 0 18px; }
+.forme-rationale-copy p:last-child { margin-bottom:0; }
+.forme-rationale-graphic { position:absolute; left:40px; top:628px; width:1047px; height:246px; }
+.forme-rationale-photo { position:absolute; left:207px; top:573px; width:240px; height:301px; object-fit:cover; }
+@media(max-width:760px) { .forme-palette-motion { gap:10px; } .forme-palette-info { font-size:clamp(7px,1.8vw,12px); } }
 @media(prefers-reduced-motion:reduce) {
  .forme-heading-mask > img { animation:none !important; opacity:1; transform:none; }
  .forme-motion-button .forme-button-circles { transition:none; }

@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import useFormeMotion, { iconTimeline, figmaEase } from './useFormeMotion.js';
 import useRevealOnScroll from './useRevealOnScroll.js';
@@ -20,7 +20,21 @@ export function FormeOverviewHeading() {
 
 export function FormeMotionButton({ className = '', children, ...props }) {
   const [pressed, setPressed] = useState(false);
-  return <button type="button" {...props} onClick={() => setPressed(value => !value)} className={'forme-motion-button ' + className + (pressed ? ' is-pressed' : '')}>
+  const [entering, setEntering] = useState(false);
+  const buttonRef = useRef(null);
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let timer;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      setEntering(true);
+      clearTimeout(timer);
+      timer = setTimeout(() => setEntering(false), 650);
+    }, { threshold: .01 });
+    observer.observe(buttonRef.current);
+    return () => { observer.disconnect(); clearTimeout(timer); };
+  }, []);
+  return <button ref={buttonRef} type="button" {...props} onClick={() => setPressed(value => !value)} className={'forme-motion-button ' + className + (pressed ? ' is-pressed' : '') + (entering ? ' is-entering' : '')}>
     <img className="forme-button-circles" src={asset('ButtonMotion-imgGroup38.svg')} alt="" />
     <span className="forme-button-label">{children}</span>
   </button>;

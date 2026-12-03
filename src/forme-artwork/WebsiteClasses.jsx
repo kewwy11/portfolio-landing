@@ -1,8 +1,22 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 export default function WebsiteClasses() {
   const [active, setActive] = useState(null);
+  const root = useRef(null);
+  const previewTimer = useRef(null);
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      setActive(0);
+      clearTimeout(previewTimer.current);
+      previewTimer.current = setTimeout(() => setActive(null), 1200);
+    }, { threshold: .01 });
+    observer.observe(root.current);
+    return () => { observer.disconnect(); clearTimeout(previewTimer.current); };
+  }, []);
+  const preview = index => { clearTimeout(previewTimer.current); setActive(index); };
   return (
-    <div className="fa314" data-node-id="356:5767">
+    <div ref={root} className="fa314" data-node-id="356:5767">
       <p className="fa315" data-node-id="356:5768">
         Find your kind of strong.
       </p>
@@ -52,10 +66,10 @@ export default function WebsiteClasses() {
           </div>
         </div>
         {active !== null && <img className="forme-class-preview" style={{ top: [0, 22, 153, 174][active] * .6581079271 }} src={import.meta.env.BASE_URL + 'assets/forme/' + ['Class0-imgProperty1Rectangle139.png','Class1-imgProperty1Rectangle137.png','Class2-imgProperty1Rectangle136.png','website-background-imgFrame1466.png'][active]} alt={['Reformer Sculpt class','Mat Pilates class','Stretch and Align class','Power Pilates class'][active]} />}
-        <button type="button" className="fa323 forme-class-hit" data-node-id="I356:5769;304:110" data-name="Reformer Sculpt hover area"  aria-label="Preview Reformer Sculpt" aria-pressed={active === 0} onPointerEnter={() => setActive(0)} onFocus={() => setActive(0)} onBlur={() => setActive(null)} onClick={() => setActive(active === 0 ? null : 0)} />
-        <button type="button" className="fa324 forme-class-hit" data-node-id="I356:5769;304:111" data-name="Mat Pilates hover area"  aria-label="Preview Mat Pilates" aria-pressed={active === 1} onPointerEnter={() => setActive(1)} onFocus={() => setActive(1)} onBlur={() => setActive(null)} onClick={() => setActive(active === 1 ? null : 1)} />
-        <button type="button" className="fa325 forme-class-hit" data-node-id="I356:5769;304:112" data-name="Stretch & Align hover area"  aria-label="Preview Stretch and Align" aria-pressed={active === 2} onPointerEnter={() => setActive(2)} onFocus={() => setActive(2)} onBlur={() => setActive(null)} onClick={() => setActive(active === 2 ? null : 2)} />
-        <button type="button" className="fa326 forme-class-hit" data-node-id="I356:5769;304:113" data-name="Power Pilates hover area"  aria-label="Preview Power Pilates" aria-pressed={active === 3} onPointerEnter={() => setActive(3)} onFocus={() => setActive(3)} onBlur={() => setActive(null)} onClick={() => setActive(active === 3 ? null : 3)} />
+        <button type="button" className="fa323 forme-class-hit" data-node-id="I356:5769;304:110" data-name="Reformer Sculpt hover area"  aria-label="Preview Reformer Sculpt" aria-pressed={active === 0} onPointerEnter={() => preview(0)} onFocus={() => preview(0)} onBlur={() => setActive(null)} onClick={() => preview(active === 0 ? null : 0)} />
+        <button type="button" className="fa324 forme-class-hit" data-node-id="I356:5769;304:111" data-name="Mat Pilates hover area"  aria-label="Preview Mat Pilates" aria-pressed={active === 1} onPointerEnter={() => preview(1)} onFocus={() => preview(1)} onBlur={() => setActive(null)} onClick={() => preview(active === 1 ? null : 1)} />
+        <button type="button" className="fa325 forme-class-hit" data-node-id="I356:5769;304:112" data-name="Stretch & Align hover area"  aria-label="Preview Stretch and Align" aria-pressed={active === 2} onPointerEnter={() => preview(2)} onFocus={() => preview(2)} onBlur={() => setActive(null)} onClick={() => preview(active === 2 ? null : 2)} />
+        <button type="button" className="fa326 forme-class-hit" data-node-id="I356:5769;304:113" data-name="Power Pilates hover area"  aria-label="Preview Power Pilates" aria-pressed={active === 3} onPointerEnter={() => preview(3)} onFocus={() => preview(3)} onBlur={() => setActive(null)} onClick={() => preview(active === 3 ? null : 3)} />
       </div>
     </div>
   );

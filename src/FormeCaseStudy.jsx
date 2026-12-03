@@ -9,6 +9,7 @@ import FormeWebsiteShowcase from './FormeWebsiteShowcase.jsx';
 import FormeDumbbells from './FormeDumbbells.jsx';
 import FormeFinishingSections from './FormeFinishingSections.jsx';
 import ContactArtwork from './forme-artwork/ContactArtwork.jsx';
+import FormePaletteMotion from './FormePaletteMotion.jsx';
 import { FormeOverviewHeading, FormeIconBoard } from './FormeMotion.jsx';
 import './lumis-brand-case-study.css';
 import './forme-fonts.css';
@@ -24,16 +25,6 @@ const details = [['Role', 'Brand Designer\nVisual Designer\nBrand Strategist'], 
 function Film({ name, label, width, height }) {
   return <div className="forme-film" style={{ aspectRatio: width + '/' + height }}>
     <Media video={'videos/forme-' + name + '.mp4'} image={'videos/forme-' + name + '-poster.webp'} alt={label} width={width} height={height} />
-  </div>;
-}
-
-function Palette({ blue = false }) {
-  return <div className={'forme-palette-column' + (blue ? ' forme-palette-blue' : '')}>
-    <div className="forme-swatch">
-      <div><p>Color name<br />Plum burgundy</p><p>Hex<br />#5F0032</p></div>
-      <div><p>RGB<br />95, 0, 50</p><p>CMYK<br />95, 0, 50</p></div>
-    </div>
-    <img src={asset(blue ? 'palette-imgFrame749.png' : 'palette-imgFrame748.png')} alt={blue ? 'Blue Pilates ankle weights' : 'Burgundy Forme activewear'} loading="lazy" />
   </div>;
 }
 
@@ -94,9 +85,9 @@ export default function FormeCaseStudy() {
         <Film name="typography" label="Forme Okine Sans typography animation" width={555.5} height={721} />
         <FormeArtwork width={555.5} height={721} label="Okine Sans typography specimen"><TypeSpecimen /></FormeArtwork>
       </section>
-      <section id="forme-palette" className="forme-pair" data-node-id="260:225" aria-label="Visuals and Mockups"><Palette /><Palette blue /></section>
-      <section id="forme-rationale" data-node-id="352:5679" aria-label="Identity design rationale">
-        <FormeArtwork width={1127} height={721} label="Forme logo, colour, layout, typography and photography"><IdentityRationale /></FormeArtwork>
+      <section id="forme-palette" className="forme-pair" data-node-id="260:225" aria-label="Visuals and Mockups"><FormePaletteMotion /></section>
+      <section id="forme-rationale" data-node-id="446:2042" aria-label="Identity design rationale">
+        <FormeArtwork width={1127} height={896} label="Forme logo, colour, layout, typography and photography"><IdentityRationale /></FormeArtwork>
       </section>
       <section id="forme-visuals" className="forme-pair" data-node-id="379:1495" aria-label="Brand applications">
         <Film name="campaign" label="Forme activewear campaign" width={555.5} height={700} />

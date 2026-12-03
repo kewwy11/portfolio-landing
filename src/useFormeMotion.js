@@ -4,7 +4,7 @@ import { CustomEase } from 'gsap/CustomEase';
 
 gsap.registerPlugin(CustomEase);
 export const figmaEase = CustomEase.create('forme-figma', '.42,0,.58,1');
-export const pullEase = CustomEase.create('forme-pull', '.68,0,.18,1');
+export const pullEase = CustomEase.create('forme-pull', '.62,0,.30,1');
 
 // Preserve progress when a board leaves the viewport or the tab is hidden.
 // matchMedia also restores the original artwork when reduced motion changes.
@@ -68,9 +68,9 @@ export function storyTimeline(root) {
       const rank = Math.max(0, index - step);
       const at = step * beat + .75 + rank * .14;
       const rest = -step * pitch;
-      timeline.to(card, { x: rest + 7, duration: .18, ease: 'power2.inOut' }, at)
-        .to(card, { x: rest - pitch - 5, duration: .58, ease: pullEase }, at + .18)
-        .to(card, { x: rest - pitch, duration: .22, ease: 'power2.out' }, at + .76);
+      timeline.to(card, { x: rest + 5, duration: .22, ease: 'sine.inOut' }, at)
+        .to(card, { x: rest - pitch - 3, duration: .62, ease: pullEase }, at + .22)
+        .to(card, { x: rest - pitch, duration: .25, ease: 'sine.out' }, at + .84);
     });
   }
   // The second copy occupies the first copy's exact resting slots at the seam.
