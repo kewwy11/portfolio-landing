@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useRef } from 'react';
+import useFormeMotion, { storyTimeline } from '../useFormeMotion.js';
 const imgInstagramStory26 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory26.png";
 const imgInstagramStory25 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory25.png";
 const imgInstagramStory27 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory27.png";
@@ -25,9 +26,9 @@ const imgFrame592 = import.meta.env.BASE_URL + "assets/forme/Stories-imgFrame592
 const imgPlogo5 = import.meta.env.BASE_URL + "assets/forme/Stories-imgPlogo5.svg";
 
 export default function Stories() {
-  return (
-    <div className="fa38" data-node-id="272:464">
-      <div className="fa153" data-node-id="272:735">
+ const ref = useRef(null);
+ useFormeMotion(ref, storyTimeline);
+ const designs = React.Children.toArray((<>
         <div className="fa154" data-node-id="272:585" data-name="Instagram story - 26">
           <img alt="" className="fa31" src={imgInstagramStory26} />
           <div className="fa155" data-node-id="272:588">
@@ -488,7 +489,9 @@ export default function Stories() {
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  );
+
+</>).props.children);
+ return <div ref={ref} className="fa38 forme-story-motion" data-node-id="272:464">
+   <div className="forme-story-window"><div className="fa153" data-node-id="272:735">{[0, 1].flatMap(copy => designs.map((card, index) => React.cloneElement(card, { key: copy + '-' + index, 'aria-hidden': copy ? true : undefined, 'data-story': index })))}</div></div>
+ </div>;
 }

@@ -1,4 +1,5 @@
 import React from 'react';
+import { FormeMotionButton } from '../FormeMotion.jsx';
 const imgGroup = import.meta.env.BASE_URL + "assets/forme/WebsiteFooter-imgGroup.svg";
 const imgGroup1 = import.meta.env.BASE_URL + "assets/forme/WebsiteFooter-imgGroup1.svg";
 const imgGroup2 = import.meta.env.BASE_URL + "assets/forme/WebsiteFooter-imgGroup2.svg";
@@ -226,11 +227,7 @@ export default function WebsiteFooter() {
               Email Address
             </p>
           </div>
-          <div className="fa394" data-node-id="356:5807">
-            <p className="fa395" data-node-id="356:5808">
-              Send
-            </p>
-          </div>
+          <FormeMotionButton className="fa394" data-node-id="356:5807">Send</FormeMotionButton>
         </div>
       </div>
       <div className="fa396" data-node-id="356:5809">

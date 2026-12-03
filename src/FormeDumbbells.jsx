@@ -1,8 +1,12 @@
-import React from 'react';
+import React, { useRef } from 'react';
+import useFormeMotion from './useFormeMotion.js';
+import { overviewTilt } from './FormeMotion.jsx';
 const asset = name => import.meta.env.BASE_URL + 'assets/forme/overview-' + name + '.svg';
 // Keep the original transparent vector layers; there is no rectangular backing.
 export default function FormeDumbbells() {
- return <svg className="forme-dumbbells" viewBox="0 0 122.9557 126.7139" aria-hidden="true" style={{overflow:'visible'}}>
+  const ref = useRef(null);
+  useFormeMotion(ref, overviewTilt);
+ return <svg ref={ref} className="forme-dumbbells" viewBox="0 0 122.9557 126.7139" aria-hidden="true" style={{overflow:'visible'}}>
   <image href={asset('imgVector')} x={82.10424} y={42.92430} width={45.75162} height={53.88559} preserveAspectRatio="none" />
   <image href={asset('imgVector1')} x={79.73498} y={45.22302} width={44.05939} height={53.28787} preserveAspectRatio="none" />
   <image href={asset('imgVector2')} x={70.05221} y={47.77378} width={49.34427} height={54.05824} preserveAspectRatio="none" />

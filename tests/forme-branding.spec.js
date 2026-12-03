@@ -57,7 +57,7 @@ for (const width of [1440, 390]) {
     expect(Math.abs(geometry.join)).toBeLessThan(.05);
     for (const gap of geometry.gaps) expect(Math.abs(gap)).toBeLessThan(.05);
     expect(geometry.overflow).toBe(false);
-    const order = await page.locator('.forme-content > section').evaluateAll(sections => sections.slice(-6).map(s => s.dataset.nodeId));
-    expect(order).toEqual(['379:1497', '272:459', '379:1498', '277:2484', '405:3469', '405:3479']);
+    const order = await page.locator('.forme-content > section').evaluateAll(sections => sections.slice(-7).map(s => s.dataset.nodeId));
+    expect(order).toEqual(['379:1497', '272:459', '379:1498', '277:2484', '405:3469', '405:3479', '415:5162']);
   });
 }

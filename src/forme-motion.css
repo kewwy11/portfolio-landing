@@ -1,0 +1,43 @@
+.forme-icon-board { position:relative; width:100%; height:100%; }
+.forme-heading-mask { overflow:hidden; }
+.forme-heading-mask > img { opacity:0; transform:translateY(105%); }
+.forme-heading-mask.is-revealed > img { animation:forme-heading-enter 400ms cubic-bezier(.12,.23,.5,1) both; }
+@keyframes forme-heading-enter { to { opacity:1; transform:translateY(0); } }
+.forme-motion-button { appearance:none; border:0; cursor:pointer; overflow:hidden; isolation:isolate; color:#5f0032; font-family:'Forme Manrope',sans-serif; }
+.forme-motion-button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+.forme-motion-button .forme-button-circles { position:absolute; left:-189.5328%; top:-449.9965%; width:204.7105%; max-width:none; height:auto; pointer-events:none; transition:left .5s cubic-bezier(.42,0,1,1),top .5s cubic-bezier(.42,0,1,1),width .5s cubic-bezier(.42,0,1,1); }
+.forme-motion-button:is(:hover,:focus-visible,.is-pressed) .forme-button-circles { left:-89.5214%; top:-566.234%; width:267.5005%; }
+.forme-button-label { position:relative; z-index:1; }
+.forme-artwork .forme-motion-button { display:grid; place-items:center; padding:0; font-size:13.162px; font-weight:600; letter-spacing:-.263px; }
+.forme-artwork .forme-motion-button.fa394 { font-size:10.53px; }
+.forme-story-motion { overflow:hidden; }
+.forme-story-window { position:absolute; left:68px; right:0; top:0; height:100%; overflow:hidden; }
+.forme-artwork .forme-story-window .fa153 { left:0; }
+.forme-hero-motion { position:relative; width:100%; height:100%; overflow:hidden; background:#fff7de; }
+.forme-hero-design { width:1440px; height:910px; position:relative; transform:scale(.6581079271); transform-origin:top left; }
+.forme-hero-slide { position:absolute; inset:0; }
+.forme-hero-main-photo { position:absolute; left:24px; top:24px; width:688px; height:862px; overflow:hidden; }
+.forme-hero-main-photo > img:first-child { width:100%; height:100%; object-fit:cover; }
+.forme-hero-slide-1 .forme-hero-main-photo > img:first-child { position:absolute; height:114.48%; top:-7.24%; }
+.forme-hero-main-photo .forme-hero-wordmark { position:absolute; left:2.91%; top:2.55%; width:15.55%; height:2.92%; }
+.forme-hero-inset { position:absolute; left:520px; top:640px; width:312px; height:204px; border:10px solid #fff7de; }
+.forme-hero-inset img { width:100%; height:100%; object-fit:cover; }
+.forme-hero-copy-area { position:absolute; left:730px; top:42px; width:686px; height:862px; }
+.forme-hero-copy { position:absolute; left:50%; top:50%; translate:-50% -50%; display:flex; flex-direction:column; align-items:center; gap:54px; color:#5f0032; text-align:center; }
+.forme-hero-slide:not(.forme-hero-slide-0) .forme-hero-copy { height:622px; justify-content:space-between; }
+.forme-hero-headline { font:700 72px/64px 'Forme Okine',sans-serif; letter-spacing:-1.44px; text-transform:uppercase; }
+.forme-hero-description { width:275px; margin:32px auto 0 !important; font:400 16px/24px 'Forme Manrope',sans-serif; letter-spacing:-.32px; }
+.forme-hero-explore { width:160px; height:160px; border:2px solid #5f0032; border-radius:50%; display:grid; place-items:center; font:600 16px 'Forme Manrope',sans-serif; letter-spacing:-.32px; }
+.forme-hero-menu { position:absolute; left:1380.5px; top:43.5px; width:35.5px; height:13px; }
+.forme-class-preview { position:absolute; left:65.8108px; width:198.0905px; height:230.996px; object-fit:cover; pointer-events:none; }
+.forme-class-hit { appearance:none; padding:0; border:0; cursor:pointer; background:transparent; }
+.forme-class-hit:focus-visible { outline:2px solid #5f0032; outline-offset:-3px; }
+.forme-class-active { background:#fcf2d3; }
+.forme-contact-title { position:absolute; left:31.66px; top:83.1px; width:709px; height:337px; margin:0; }
+.forme-contact-title img { display:block; width:709px; height:337px; }
+.forme-contact-art [data-node-id="415:5162"] > div { z-index:1; }
+.forme-contact-art { overflow:hidden; }
+@media(prefers-reduced-motion:reduce) {
+ .forme-heading-mask > img { animation:none !important; opacity:1; transform:none; }
+ .forme-motion-button .forme-button-circles { transition:none; }
+}

@@ -1,4 +1,5 @@
 import React from 'react';
+import { FormeMotionButton } from '../FormeMotion.jsx';
 const imgRectangle127 = import.meta.env.BASE_URL + "assets/forme/WebsiteCommunity-imgRectangle127.png";
 const imgRectangle133 = import.meta.env.BASE_URL + "assets/forme/WebsiteCommunity-imgRectangle133.png";
 const imgRectangle134 = import.meta.env.BASE_URL + "assets/forme/WebsiteCommunity-imgRectangle134.png";
@@ -49,16 +50,7 @@ export default function WebsiteCommunity() {
           </p>
           <div className="fa340" data-node-id="356:5784">
             <p className="fa341" data-node-id="356:5785">{`The best things in life are better together. At Forme, we're building more than a Pilates studio. We're creating a space for women to connect, challenge themselves, and celebrate each other's strength.`}</p>
-            <div className="fa262" data-node-id="356:5786" data-name="Get started">
-              <div className="fa263" data-node-id="I356:5786;322:4290" data-name="Passing circles">
-                <div className="fa264" data-node-id="I356:5786;322:4307">
-                  <img alt="" className="fa24" src={imgGroup38} />
-                </div>
-              </div>
-              <p className="fa265" data-node-id="I356:5786;322:4293">
-                Join the girls!
-              </p>
-            </div>
+            <FormeMotionButton className="fa262" data-node-id="356:5786">Join the girls!</FormeMotionButton>
           </div>
         </div>
       </div>

@@ -3,14 +3,18 @@ import Media from './Media.jsx';
 import FormeArtwork from './FormeArtwork.jsx';
 import TypeSpecimen from './forme-artwork/TypeSpecimen.jsx';
 import IdentityRationale from './forme-artwork/IdentityRationale.jsx';
-import SocialPosts from './forme-artwork/SocialPosts.jsx';
+import SocialPosts from './forme-artwork/SocialPostsNew.jsx';
 import Stories from './forme-artwork/Stories.jsx';
 import FormeWebsiteShowcase from './FormeWebsiteShowcase.jsx';
 import FormeDumbbells from './FormeDumbbells.jsx';
 import FormeFinishingSections from './FormeFinishingSections.jsx';
+import ContactArtwork from './forme-artwork/ContactArtwork.jsx';
+import { FormeOverviewHeading, FormeIconBoard } from './FormeMotion.jsx';
 import './lumis-brand-case-study.css';
 import './forme-fonts.css';
 import './forme-case-study.css';
+import './forme-new-artwork.css';
+import './forme-motion.css';
 
 const base = import.meta.env.BASE_URL;
 const asset = name => base + 'assets/forme/' + name;
@@ -69,7 +73,7 @@ export default function FormeCaseStudy() {
       <section id="forme-overview" className="forme-overview" data-node-id="270:303" aria-labelledby="forme-overview-title">
         <img className="forme-overview-left" src={asset('overview-imgRectangle121.png')} alt="Overhead Pilates stretch on a Forme mat" loading="lazy" />
         <div className="forme-overview-copy">
-          <h2 id="forme-overview-title"><img src={asset('overview-title.png')} alt="Project Overview" /></h2>
+          <FormeOverviewHeading />
           <div><p>FORME is a premium, lifestyle-driven Pilates brand for women who embrace strength, femininity, sensuality, and elegance.</p>
           <p>The project explores a different expression of femininity in the fitness industry, exploring something different from the soft, delicate Pilates aesthetic.</p>
           <p>The goal was to develop a distinctive brand identity that celebrates the art of movement and empowers women to feel strong, confident, and feminine.</p></div>
@@ -102,14 +106,17 @@ export default function FormeCaseStudy() {
         <div className="forme-bottle-art"><img src={asset('bottles-imgPastelPinkFormBottleCollection1.png')} alt="Forme burgundy and periwinkle water bottles on a pink set" loading="lazy" /></div>
         <Film name="brand-voice" label="Forme brand personality and tone of voice" width={555.5} height={700} />
       </section>
-      <section id="forme-social" data-node-id="272:1315" aria-label="Social media posts">
-        <FormeArtwork width={1127} height={696} label="Forme Instagram post designs"><SocialPosts /></FormeArtwork>
+      <section id="forme-social" data-node-id="408:4317" aria-label="Social media posts">
+        <FormeArtwork width={1127} height={1408.75} label="Forme Instagram post designs"><SocialPosts /></FormeArtwork>
       </section>
       <section id="forme-stories" data-node-id="272:464" aria-label="Social media stories">
         <FormeArtwork width={1127} height={765} label="Forme Instagram stories: weekly sessions, class schedule, and community"><Stories /></FormeArtwork>
       </section>
       <section id="forme-digital" data-node-id="379:1502" aria-label="Digital Experience"><FormeWebsiteShowcase /></section>
       <FormeFinishingSections />
+      <section id="forme-contact" data-node-id="415:5162" aria-label="Have a project in mind?">
+        <FormeArtwork width={1127} height={631.563} className="forme-contact-art" label="Available for freelance work, full-time roles and collaborations"><FormeIconBoard><ContactArtwork /></FormeIconBoard></FormeArtwork>
+      </section>
     </main>
   </div>;
 }
