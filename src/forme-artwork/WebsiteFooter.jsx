@@ -205,7 +205,7 @@ export default function WebsiteFooter() {
         </div>
       </div>
       <p className="fa383" data-node-id="356:5798">
-        Your strongest self starts here.
+        Strong is the new sexy!!
       </p>
       <div className="fa384" data-node-id="356:5799">
         <p className="fa385">{`About Us `}</p>

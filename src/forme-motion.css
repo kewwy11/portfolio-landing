@@ -13,9 +13,12 @@
 .forme-story-motion { overflow:hidden; }
 .forme-story-window { position:absolute; left:68px; right:0; top:0; height:100%; overflow:hidden; }
 .forme-artwork .forme-story-window .fa153 { left:0; }
-.forme-artwork .fa224 { top:calc(50% + 15.6px); }
+.forme-artwork .forme-motion-button.fa394 .forme-button-circles { display:none; }
+.forme-artwork .forme-motion-button.fa394::before { content:""; position:absolute; left:-160%; top:105%; width:210%; aspect-ratio:1; border-radius:50%; background:#fff7de; pointer-events:none; transition:left .5s cubic-bezier(.42,0,1,1),top .5s cubic-bezier(.42,0,1,1),width .5s cubic-bezier(.42,0,1,1); }
+.forme-artwork .forme-motion-button.fa394:is(:hover,:focus-visible,.is-pressed,.is-entering)::before { left:-25%; top:-170%; width:185%; }
 .forme-motion-button.is-entering .forme-button-circles { left:-89.5214%; top:-566.234%; width:267.5005%; }
 .forme-hero-motion { position:relative; width:100%; height:100%; overflow:hidden; background:#fff7de; }
+.forme-website-panel[inert] { pointer-events:none; }
 .forme-hero-design { width:1440px; height:910px; position:relative; transform:scale(.6581079271); transform-origin:top left; }
 .forme-hero-slide { position:absolute; inset:0; }
 .forme-hero-main-photo { position:absolute; left:24px; top:24px; width:688px; height:862px; overflow:hidden; }
@@ -45,7 +48,6 @@
 .forme-palette-top-mask,.forme-palette-photo-mask { position:relative; height:50%; width:100%; overflow:hidden; }
 .forme-palette-layer { width:100%; height:100%; }
 .forme-palette-layer.is-incoming { transform:translateY(100%); }
-.forme-palette-layer.is-incoming.is-moving { transform:translateY(0); transition:transform 1250ms cubic-bezier(.48,0,.52,1); }
 .forme-palette-info { box-sizing:border-box; width:100%; height:100%; padding:2.883%; display:flex; flex-direction:column; justify-content:space-between; font:400 clamp(8px,1.16vw,16px)/1.375 'Forme Okine',sans-serif; text-transform:uppercase; }
 .forme-palette-info > div { display:flex; justify-content:space-between; gap:8px; }
 .forme-palette-info p { margin:0; }

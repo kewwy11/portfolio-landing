@@ -70,7 +70,7 @@ export default function FormeCaseStudy() {
           <p>The goal was to develop a distinctive brand identity that celebrates the art of movement and empowers women to feel strong, confident, and feminine.</p></div>
         </div>
         <FormeDumbbells />
-        <p className="forme-credit">Design Princess<span>Visual Designer</span></p>
+        <p className="forme-credit">Grateful Erhis<span>Visual Designer</span></p>
         <p className="forme-studio">Forme Studios<span>A Pilates Brand</span></p>
         <img className="forme-overview-right" src={asset('overview-imgRectangle122.png')} alt="Woman stretching on a Pilates reformer" loading="lazy" />
       </section>

@@ -2,14 +2,18 @@ import { test, expect } from '@playwright/test';
 
 test('palette wipes both cards together and landing buttons animate on entry', async ({ page }) => {
   await page.goto('/projects/forme');
+  await expect(page.locator('.forme-credit')).toContainText('Grateful Erhis');
   const palette = page.locator('#forme-palette');
   await palette.scrollIntoViewIfNeeded();
   await expect(palette.locator('.forme-palette-card')).toHaveCount(2);
   await expect(palette.locator('.forme-palette-card').first()).toContainText('Plum burgundy');
   await expect(palette.locator('.forme-palette-card').nth(1)).toContainText('Periwinkle');
-  await expect(palette.locator('.forme-palette-overlay').first()).toBeVisible({ timeout: 5000 });
-  const bothMoving = await palette.locator('.forme-palette-card').evaluateAll(cards => cards.every(card => card.querySelectorAll('.forme-palette-layer.is-incoming.is-moving').length === 2));
-  expect(bothMoving).toBe(true);
+  await expect.poll(() => palette.locator('.forme-palette-card').evaluateAll(cards => {
+    const layers = cards.flatMap(card => [...card.querySelectorAll('.forme-palette-layer.is-incoming')]);
+    const animations = layers.map(layer => layer.getAnimations()[0]);
+    return layers.length === 4 && animations.every(animation => animation?.playState === 'running')
+      && Math.max(...animations.map(animation => animation.currentTime)) - Math.min(...animations.map(animation => animation.currentTime)) < 20;
+  }), { timeout: 20000, intervals: [50, 50, 100] }).toBe(true);
   await expect(palette.locator('.forme-palette-overlay')).toHaveCount(0, { timeout: 4000 });
   await expect(palette.locator('.forme-palette-card').first()).toContainText('pale pink');
   await expect(palette.locator('.forme-palette-card').nth(1)).toContainText('Half Dutch White');
@@ -18,9 +22,12 @@ test('palette wipes both cards together and landing buttons animate on entry', a
   await expect(rationale.locator('[data-node-id="446:2042"]')).toBeVisible();
   const artwork = await rationale.locator('.forme-rationale-photo, .forme-rationale-graphic').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0));
   expect(artwork).toBe(true);
-  const send = page.locator('#forme-digital .forme-motion-button.fa394').first();
+  const send = page.locator('#forme-digital .forme-motion-button.fa394').last();
+  await expect(page.locator('#forme-digital .fa383').first()).toContainText('Strong is the new sexy!!');
   await send.scrollIntoViewIfNeeded();
   await expect(send).toHaveClass(/is-entering/, { timeout: 2000 });
+  await send.hover();
+  await expect.poll(() => send.evaluate(element => getComputedStyle(element, '::before').left)).not.toBe('auto');
 });
 
 test('stories pull independently, keep their shape, and cross the loop boundary without a jump', async ({ page }) => {

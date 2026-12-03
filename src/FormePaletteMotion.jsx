@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 const base = import.meta.env.BASE_URL + 'assets/forme/';
 const colors = [
@@ -16,8 +16,8 @@ function Swatch({ color }) {
     <div><p>RGB<br />{color.rgb}</p><p>CMYK<br />{color.cmyk}</p></div>
   </div>;
 }
-function Layer({ color, incoming, moving }) {
-  const className = 'forme-palette-layer' + (incoming ? ' is-incoming' : '') + (moving ? ' is-moving' : '');
+function Layer({ color, incoming }) {
+  const className = 'forme-palette-layer' + (incoming ? ' is-incoming' : '');
   return <>
     <div className="forme-palette-top-mask"><div className={className}><Swatch color={color} /></div></div>
     <div className="forme-palette-photo-mask"><div className={className}><img src={base + color.image} alt={color.name + ' Forme photography'} /></div></div>
@@ -25,10 +25,20 @@ function Layer({ color, incoming, moving }) {
 }
 export default function FormePaletteMotion() {
   const root = useRef(null);
+  const overlays = useRef([]);
   const [visible, setVisible] = useState(false);
+  const [ready, setReady] = useState(false);
   const [pair, setPair] = useState(0);
   const [next, setNext] = useState(null);
-  const [moving, setMoving] = useState(false);
+  useEffect(() => {
+    let mounted = true;
+    Promise.all(colors.map(color => {
+      const image = new Image();
+      image.src = base + color.image;
+      return image.decode().catch(() => {});
+    })).then(() => { if (mounted) setReady(true); });
+    return () => { mounted = false; };
+  }, []);
   useEffect(() => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting && !document.hidden), { threshold: .05 });
@@ -36,20 +46,27 @@ export default function FormePaletteMotion() {
     return () => observer.disconnect();
   }, []);
   useEffect(() => {
-    if (!visible || next !== null) return;
+    if (!visible || !ready || next !== null) return;
     const timer = setTimeout(() => setNext((pair + 1) % pairs.length), 2600);
     return () => clearTimeout(timer);
-  }, [visible, pair, next]);
-  useEffect(() => {
+  }, [visible, ready, pair, next]);
+  useLayoutEffect(() => {
     if (next === null) return;
-    const frame = requestAnimationFrame(() => requestAnimationFrame(() => setMoving(true)));
-    const finish = setTimeout(() => { setPair(next); setNext(null); setMoving(false); }, 1270);
-    return () => { cancelAnimationFrame(frame); clearTimeout(finish); };
+    const layers = overlays.current.flatMap(overlay => [...overlay.querySelectorAll('.forme-palette-layer')]);
+    const animations = layers.map(layer => layer.animate(
+      [{ transform: 'translateY(100%)' }, { transform: 'translateY(0)' }],
+      { duration: 1250, easing: 'cubic-bezier(.48,0,.52,1)', fill: 'forwards' }
+    ));
+    Promise.all(animations.map(animation => animation.finished)).then(() => {
+      setPair(next);
+      setNext(null);
+    }).catch(() => {});
+    return () => animations.forEach(animation => animation.cancel());
   }, [next]);
   return <div ref={root} className="forme-palette-motion" aria-label="Forme colour palette">
     {[0, 1].map(slot => <div className="forme-palette-card" key={slot}>
       <Layer color={colors[pairs[pair][slot]]} />
-      {next !== null && <div className="forme-palette-overlay"><Layer color={colors[pairs[next][slot]]} incoming moving={moving} /></div>}
+      {next !== null && <div ref={element => { overlays.current[slot] = element; }} className="forme-palette-overlay"><Layer color={colors[pairs[next][slot]]} incoming /></div>}
     </div>)}
   </div>;
 }
