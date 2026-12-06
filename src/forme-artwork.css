@@ -230,6 +230,7 @@
 .forme-artwork .fa217{background:#f5edd1;align-content:stretch;display:flex;flex:1 0 0;gap:6.183px;align-items:center;min-height:1px;padding-left:14.838px;padding-right:14.838px;padding-top:7.419px;padding-bottom:7.419px;position:relative;border-radius:6.183px;width:100%}
 .forme-artwork .fa218{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:12.36px;top:26.89px}
 .forme-artwork .fa219{background:white;height:593.537px;overflow:clip;position:relative;flex-shrink:0;width:333.865px}
+.forme-artwork .fa219 .fa220,.forme-artwork .fa219 .fa221,.forme-artwork .fa219 .fa226,.forme-artwork .fa219 .fa155{--fa-y:0}
 .forme-artwork .fa220{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;background:white;height:197.846px;left:50%;overflow:clip;top:0;width:333.865px}
 .forme-artwork .fa221{--fa-x:-50%;translate:var(--fa-x,0) var(--fa-y,0);position:absolute;height:436.112px;left:calc(50% - 0.13px);top:-43.28px;width:348.455px}
 .forme-artwork .fa222{position:absolute;align-content:stretch;display:flex;gap:7.419px;align-items:center;left:279.46px;top:33.39px}

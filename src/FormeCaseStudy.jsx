@@ -65,11 +65,11 @@ export default function FormeCaseStudy() {
         <img className="forme-overview-left" src={asset('overview-imgRectangle121.png')} alt="Overhead Pilates stretch on a Forme mat" loading="lazy" />
         <div className="forme-overview-copy">
           <FormeOverviewHeading />
+          <FormeDumbbells />
           <div><p>FORME is a premium, lifestyle-driven Pilates brand for women who embrace strength, femininity, sensuality, and elegance.</p>
           <p>The project explores a different expression of femininity in the fitness industry, exploring something different from the soft, delicate Pilates aesthetic.</p>
           <p>The goal was to develop a distinctive brand identity that celebrates the art of movement and empowers women to feel strong, confident, and feminine.</p></div>
         </div>
-        <FormeDumbbells />
         <p className="forme-credit">Grateful Erhis<span>Visual Designer</span></p>
         <p className="forme-studio">Forme Studios<span>A Pilates Brand</span></p>
         <img className="forme-overview-right" src={asset('overview-imgRectangle122.png')} alt="Woman stretching on a Pilates reformer" loading="lazy" />

@@ -60,7 +60,7 @@
 .forme-rationale-copy p:last-child { margin-bottom:0; }
 .forme-rationale-graphic { position:absolute; left:40px; top:628px; width:1047px; height:246px; }
 .forme-rationale-photo { position:absolute; left:207px; top:573px; width:240px; height:301px; object-fit:cover; }
-@media(max-width:760px) { .forme-palette-motion { gap:10px; } .forme-palette-info { font-size:clamp(7px,1.8vw,12px); } }
+@media(max-width:760px) { .forme-palette-motion { gap:10px; } .forme-palette-info { font-size:clamp(5px,1.55vw,6px); } }
 @media(prefers-reduced-motion:reduce) {
  .forme-heading-mask > img { animation:none !important; opacity:1; transform:none; }
  .forme-motion-button .forme-button-circles { transition:none; }

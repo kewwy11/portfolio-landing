@@ -3,9 +3,9 @@ import useFormeMotion, { storyTimeline } from '../useFormeMotion.js';
 const imgInstagramStory26 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory26.png";
 const imgInstagramStory25 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory25.png";
 const imgInstagramStory27 = import.meta.env.BASE_URL + "assets/forme/Stories-imgInstagramStory27.png";
-const imgBurgundyFormeAthleticEditorial1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgBurgundyFormeAthleticEditorial1.png";
-const imgMoodyPeriwinkleHipThrustWorkout1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgMoodyPeriwinkleHipThrustWorkout1.png";
-const imgSculptedPlumActivewearEditorial1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgSculptedPlumActivewearEditorial1.png";
+const imgBurgundyFormeAthleticEditorial1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgBurgundyFormeAthleticEditorial1.webp";
+const imgMoodyPeriwinkleHipThrustWorkout1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgMoodyPeriwinkleHipThrustWorkout1.webp";
+const imgSculptedPlumActivewearEditorial1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgSculptedPlumActivewearEditorial1.webp";
 const imgFrame585 = import.meta.env.BASE_URL + "assets/forme/Stories-imgFrame585.svg";
 const imgPlogo1 = import.meta.env.BASE_URL + "assets/forme/Stories-imgPlogo1.svg";
 const imgFrame588 = import.meta.env.BASE_URL + "assets/forme/Stories-imgFrame588.svg";
@@ -429,17 +429,17 @@ export default function Stories() {
         <div className="fa219" data-node-id="272:678" data-name="Instagram post - 45">
           <div className="fa220" data-node-id="272:679" data-name="Instagram post - 16">
             <div className="fa221" data-node-id="272:680" data-name="Burgundy Forme Athletic Editorial 1">
-              <img alt="" className="fa31" src={imgBurgundyFormeAthleticEditorial1} />
+              <img alt="" className="fa31" src={imgBurgundyFormeAthleticEditorial1} fetchPriority="high" />
             </div>
             <div className="fa155" data-node-id="272:681">
               <div className="fa156" data-node-id="272:682">
                 <div className="fa157">
-                  <img alt="" className="fa54" src={imgFrame592} />
+                  <img alt="" className="fa54" src={imgFrame592} fetchPriority="high" />
                 </div>
               </div>
               <div className="fa218" data-node-id="272:688">
                 <div className="fa159" data-node-id="272:689" data-name="plogo 2">
-                  <img alt="" className="fa24" src={imgPlogo5} />
+                  <img alt="" className="fa24" src={imgPlogo5} fetchPriority="high" />
                 </div>
                 <div className="fa160" data-node-id="272:696">
                   <p className="fa161" data-node-id="272:697">
@@ -477,7 +477,7 @@ export default function Stories() {
           </div>
           <div className="fa223" data-node-id="272:710" data-name="Instagram post - 18">
             <div className="fa224" data-node-id="272:711" data-name="Moody Periwinkle Hip Thrust Workout 1">
-              <img alt="" className="fa31" src={imgMoodyPeriwinkleHipThrustWorkout1} />
+              <img alt="" className="fa31" src={imgMoodyPeriwinkleHipThrustWorkout1} fetchPriority="high" />
             </div>
             <p className="fa225" data-node-id="272:712">
               OWN YOUR FORM.
@@ -485,7 +485,7 @@ export default function Stories() {
           </div>
           <div className="fa226" data-node-id="272:713" data-name="Instagram post - 17">
             <div className="fa227" data-node-id="272:714" data-name="Sculpted Plum Activewear Editorial 1">
-              <img alt="" className="fa31" src={imgSculptedPlumActivewearEditorial1} />
+              <img alt="" className="fa31" src={imgSculptedPlumActivewearEditorial1} fetchPriority="high" />
             </div>
           </div>
         </div>
