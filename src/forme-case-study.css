@@ -71,7 +71,7 @@
  .forme-overview-copy h2 { width:90%; }
  .forme-overview-copy > div { width:100%; font-size:16px; margin-top:20px; }
  .forme-overview-copy p+p { margin-top:24px; }
- .forme-overview-copy .forme-dumbbells { top:0; left:77%; width:27%; }
+ .forme-overview-copy .forme-dumbbells { top:0; left:auto; right:0; width:27%; }
  .forme-overview-right { grid-column:2; aspect-ratio:300/329; }
  .forme-studio { grid-row:3; grid-column:1; font-size:12px; align-self:end; }
  .forme-hero-top,.forme-hero-bottom { font-size:10px; line-height:1.2; }
